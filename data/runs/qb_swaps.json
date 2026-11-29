@@ -5,8 +5,11 @@
  "week": 12,
  "espn_unmatched": [
   "BUF Mike Danna",
+  "HOU Nate Thomas",
   "MIA JuJu Brents",
-  "PIT Gabriel Rubio"
+  "NYG Dru Phillips",
+  "PIT Gabriel Rubio",
+  "TEN Matthew Wright"
  ],
  "swaps": [
   {
@@ -29,36 +32,12 @@
    "priced_name": "Daniel Jones"
   },
   {
-   "game_id": "2026_12_ATL_MIN",
-   "team": "MIN",
-   "named": "00-0029604",
-   "priced": "00-0035228",
-   "named_name": "Kirk Cousins",
-   "priced_name": "Kyler Murray"
-  },
-  {
    "game_id": "2026_13_PHI_ARI",
    "team": "ARI",
    "named": "00-0041561",
    "priced": "00-0026300",
    "named_name": "Carson Beck",
    "priced_name": "Josh Johnson"
-  },
-  {
-   "game_id": "2026_13_CAR_MIN",
-   "team": "MIN",
-   "named": "00-0029604",
-   "priced": "00-0035228",
-   "named_name": "Kirk Cousins",
-   "priced_name": "Kyler Murray"
-  },
-  {
-   "game_id": "2026_14_MIN_NE",
-   "team": "MIN",
-   "named": "00-0029604",
-   "priced": "00-0035228",
-   "named_name": "Kirk Cousins",
-   "priced_name": "Kyler Murray"
   },
   {
    "game_id": "2026_14_IND_PHI",
@@ -85,28 +64,12 @@
    "priced_name": "Josh Johnson"
   },
   {
-   "game_id": "2026_15_DET_MIN",
-   "team": "MIN",
-   "named": "00-0029604",
-   "priced": "00-0035228",
-   "named_name": "Kirk Cousins",
-   "priced_name": "Kyler Murray"
-  },
-  {
    "game_id": "2026_16_CIN_IND",
    "team": "IND",
    "named": "00-0039164",
    "priced": "00-0035710",
    "named_name": "Anthony Richardson",
    "priced_name": "Daniel Jones"
-  },
-  {
-   "game_id": "2026_16_WAS_MIN",
-   "team": "MIN",
-   "named": "00-0029604",
-   "priced": "00-0035228",
-   "named_name": "Kirk Cousins",
-   "priced_name": "Kyler Murray"
   },
   {
    "game_id": "2026_16_ARI_NO",
@@ -123,14 +86,6 @@
    "priced": "00-0035710",
    "named_name": "Anthony Richardson",
    "priced_name": "Daniel Jones"
-  },
-  {
-   "game_id": "2026_17_MIN_NYJ",
-   "team": "MIN",
-   "named": "00-0029604",
-   "priced": "00-0035228",
-   "named_name": "Kirk Cousins",
-   "priced_name": "Kyler Murray"
   },
   {
    "game_id": "2026_17_LV_ARI",
@@ -155,14 +110,6 @@
    "priced": "00-0035710",
    "named_name": "Anthony Richardson",
    "priced_name": "Daniel Jones"
-  },
-  {
-   "game_id": "2026_18_CHI_MIN",
-   "team": "MIN",
-   "named": "00-0029604",
-   "priced": "00-0035228",
-   "named_name": "Kirk Cousins",
-   "priced_name": "Kyler Murray"
   }
  ]
 }
