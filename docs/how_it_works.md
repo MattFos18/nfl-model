@@ -76,25 +76,25 @@ coefficients the cards break down:
 <!-- auto:effects -->
 | Input | Points per unit | Points per SD | Raw points, 2013 to 2025 |
 |---|---|---|---|
-| Starting QB rating | +18.256 | +1.77 |  |
-| Own offense points rating | +0.821 | +1.18 |  |
-| Opponent defense points rating | -0.993 | -1.12 |  |
-| Opponent's offseason turnover, defense | +4.583 | +1.07 |  |
-| Home | +1.823 | +0.91 | 23.77 with it (3,407 team-games), 21.87 without |
-| Offseason turnover, offense | -4.147 | -0.90 |  |
-| Wind (outdoor), per mph | -0.160 | -0.85 | 23.82 points in calm air, 21.4 at 11 to 15 mph |
-| Opponent's defensive snaps out | +0.642 | +0.42 |  |
-| Skill players out: value lost | -31.190 | -0.41 |  |
-| Opponent out of the race | +1.207 | +0.40 |  |
-| Opponent defense EPA per play | -14.025 | -0.34 |  |
-| Opponent's skill players out: value lost | +18.297 | +0.24 |  |
-| Warm-climate or dome team outdoors in the cold | -1.752 | -0.22 | 19.68 with it (95 team-games), 22.87 without |
-| Offensive snaps out | -0.296 | -0.19 |  |
-| Out of the race | -0.477 | -0.16 |  |
-| Own offense EPA per play | +3.821 | +0.12 |  |
-| Cold | +0.393 | +0.09 | 22.29 with it (374 team-games), 22.85 without |
+| Starting QB rating | +17.944 | +1.74 |  |
+| Own offense points rating | +0.824 | +1.19 |  |
+| Opponent defense points rating | -0.996 | -1.13 |  |
+| Opponent's offseason turnover, defense | +4.564 | +1.06 |  |
+| Home | +1.810 | +0.91 | 23.77 with it (3,407 team-games), 21.87 without |
+| Offseason turnover, offense | -4.133 | -0.89 |  |
+| Wind (outdoor), per mph | -0.164 | -0.88 | 23.82 points in calm air, 21.4 at 11 to 15 mph |
+| Opponent's defensive snaps out | +0.657 | +0.43 |  |
+| Opponent out of the race | +1.249 | +0.41 |  |
+| Skill players out: value lost | -30.672 | -0.41 |  |
+| Opponent defense EPA per play | -14.035 | -0.34 |  |
+| Opponent's skill players out: value lost | +17.586 | +0.23 |  |
+| Warm-climate or dome team outdoors in the cold | -1.696 | -0.21 | 19.68 with it (95 team-games), 22.87 without |
+| Offensive snaps out | -0.305 | -0.20 |  |
+| Out of the race | -0.492 | -0.16 |  |
+| Own offense EPA per play | +4.391 | +0.13 |  |
+| Cold | +0.336 | +0.08 | 22.29 with it (374 team-games), 22.85 without |
 
-The fit that priced Week 12 of 2026: 7,450 team-games from 2013 on. Points per SD is the unit's worth times the input's spread in those games, so the inputs can be compared. The flags, the wind in mph and the shares out are measured from zero; the ratings and the QB from the league average. Raw points: what teams scored with the flag on and off, before any adjustment.
+The fit that priced Week 13 of 2026: 7,482 team-games from 2013 on. Points per SD is the unit's worth times the input's spread in those games, so the inputs can be compared. The flags, the wind in mph and the shares out are measured from zero; the ratings and the QB from the league average. Raw points: what teams scored with the flag on and off, before any adjustment.
 <!-- /auto:effects -->
 
 Two expected scores per game give the spread (home minus away) and the total.

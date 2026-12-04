@@ -41,6 +41,20 @@
   "message": "games inside the forecast window without every live reading: 2026_12_KC_BUF (no wind, temperature, rain)",
   "source": "data checks"
  },
+ "data checks|games inside the forecast window without every live reading: 2026_13_BUF_NE (no wind, temperature, rain), 2026_13_CIN_CLE (no wind, temperature, rain), 2026_13_HOU_PIT (no wind, temperature, rain), 2026_13_JAX_CHI (no wind, temperature, rain), 2026_13_LAC_TB (no wind, temperature, rain), 2026_13_MIA_DEN (no wind, temperature, rain), 2026_13_SF_NYG (no wind, temperature, rain), 2026_13_WAS_TEN (no wind, temperature, rain)": {
+  "count": 1,
+  "first": "2026-12-04 09:36 UTC",
+  "last": "2026-12-04 09:36 UTC",
+  "message": "games inside the forecast window without every live reading: 2026_13_BUF_NE (no wind, temperature, rain), 2026_13_CIN_CLE (no wind, temperature, rain), 2026_13_HOU_PIT (no wind, temperature, rain), 2026_13_JAX_CHI (no wind, temperature, rain), 2026_13_LAC_TB (no wind, temperature, rain), 2026_13_MIA_DEN (no wind, temperature, rain), 2026_13_SF_NYG (no wind, temperature, rain), 2026_13_WAS_TEN (no wind, temperature, rain)",
+  "source": "data checks"
+ },
+ "data checks|played outdoor games since 2015 without every forecast reading: 0 partial, 1 missing": {
+  "count": 1,
+  "first": "2026-12-04 09:36 UTC",
+  "last": "2026-12-04 09:36 UTC",
+  "message": "played outdoor games since 2015 without every forecast reading: 0 partial, 1 missing",
+  "source": "data checks"
+ },
  "data checks|played outdoor games since 2015 without every forecast reading: 0 partial, 2 missing": {
   "count": 1,
   "first": "2026-11-21 20:22 UTC",
@@ -111,6 +125,20 @@
   "message": "2026_12_TEN_JAX: no GFS MOS reading for temp, rain; priced on Open-Meteo",
   "source": "live weather"
  },
+ "live weather|2026_13_DAL_SEA: no GFS MOS reading for wind, temp, rain; priced on Open-Meteo": {
+  "count": 1,
+  "first": "2026-12-04 09:37 UTC",
+  "last": "2026-12-04 09:37 UTC",
+  "message": "2026_13_DAL_SEA: no GFS MOS reading for wind, temp, rain; priced on Open-Meteo",
+  "source": "live weather"
+ },
+ "live weather|2026_13_HOU_PIT: no GFS MOS reading for temp, rain; priced on Open-Meteo": {
+  "count": 1,
+  "first": "2026-12-04 09:37 UTC",
+  "last": "2026-12-04 09:37 UTC",
+  "message": "2026_13_HOU_PIT: no GFS MOS reading for temp, rain; priced on Open-Meteo",
+  "source": "live weather"
+ },
  "standing checks|the stored tables still reproduce pred_v3's totals (2026 Week 10): 1 of 14: recomputed model_total / p_over_emp differ from pred_v3 (largest total gap 1.3)": {
   "count": 1,
   "first": "2026-11-21 20:36 UTC",
@@ -123,6 +151,13 @@
   "first": "2026-11-24 20:45 UTC",
   "last": "2026-11-24 20:45 UTC",
   "message": "the stored tables still reproduce pred_v3's totals (2026 Week 11): 1 of 13: recomputed model_total / p_over_emp differ from pred_v3 (largest total gap 4.19)",
+  "source": "standing checks"
+ },
+ "standing checks|the stored tables still reproduce pred_v3's totals (2026 Week 12): 1 of 16: recomputed model_total / p_over_emp differ from pred_v3 (largest total gap 1.22)": {
+  "count": 1,
+  "first": "2026-12-04 09:55 UTC",
+  "last": "2026-12-04 09:55 UTC",
+  "message": "the stored tables still reproduce pred_v3's totals (2026 Week 12): 1 of 16: recomputed model_total / p_over_emp differ from pred_v3 (largest total gap 1.22)",
   "source": "standing checks"
  },
  "wind_live|2026_11_CIN_WAS: reading from GFS run 2026-11-21T12Z (logged 2026-11-21T20-22-05Z) is more than 6 hours behind the newest run (2026-11-22T12Z); not used": {
@@ -249,6 +284,34 @@
   "first": "2026-11-27 01:40 UTC",
   "last": "2026-11-27 01:41 UTC",
   "message": "2026_12_TEN_JAX: wind reading from the Japan model alone (the other forecast is missing), not the two-model mean",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_HOU_PIT: GFS MOS run 2026-12-03T18Z at KPIT gave no wind, rain chance, temperature": {
+  "count": 2,
+  "first": "2026-12-04 09:37 UTC",
+  "last": "2026-12-04 09:39 UTC",
+  "message": "2026_13_HOU_PIT: GFS MOS run 2026-12-03T18Z at KPIT gave no wind, rain chance, temperature",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_HOU_PIT: wind reading from the Japan model alone (the other forecast is missing), not the two-model mean": {
+  "count": 2,
+  "first": "2026-12-04 09:37 UTC",
+  "last": "2026-12-04 09:39 UTC",
+  "message": "2026_13_HOU_PIT: wind reading from the Japan model alone (the other forecast is missing), not the two-model mean",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_JAX_CHI: wind reading from GFS MOS alone (the other forecast is missing), not the two-model mean": {
+  "count": 1,
+  "first": "2026-12-04 09:37 UTC",
+  "last": "2026-12-04 09:37 UTC",
+  "message": "2026_13_JAX_CHI: wind reading from GFS MOS alone (the other forecast is missing), not the two-model mean",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_MIA_DEN: wind reading from GFS MOS alone (the other forecast is missing), not the two-model mean": {
+  "count": 1,
+  "first": "2026-12-04 09:39 UTC",
+  "last": "2026-12-04 09:39 UTC",
+  "message": "2026_13_MIA_DEN: wind reading from GFS MOS alone (the other forecast is missing), not the two-model mean",
   "source": "wind_live"
  }
 }
