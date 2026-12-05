@@ -7,6 +7,6 @@ total,Final total minus the closing total,0.3223,2623,1.1239,452,1.0833,180,1.19
 total,Over rate,0.4852,2597,0.5243,452,0.5278,180,1.54,2.99,ok,
 key,Margin exactly 3,0.146,2623,0.1593,452,0.1722,180,0.74,2.48,ok,
 key,Margin exactly 7,0.0858,2623,0.0885,452,0.0778,180,0.19,2.76,ok,
-model,Model miss minus the line's miss,0.13,2623,0.2113,452,0.2591,180,0.66,1.4,ok,
-model,Model home lean (model margin minus real),0.3946,2581,0.5373,436,1.552,171,0.21,3.01,ok,
+model,Model miss minus the line's miss,0.13,2623,0.211,452,0.2582,180,0.66,1.4,ok,
+model,Model home lean (model margin minus real),0.3946,2581,0.5369,436,1.5511,171,0.21,3.01,ok,
 model,4+ flag win rate,0.5938,288,0.6333,30,0.5,10,0.42,2.33,ok,

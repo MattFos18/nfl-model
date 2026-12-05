@@ -1,4 +1,4 @@
-# Tie-out (sources and page), 2026-12-04 09:54 UTC
+# Tie-out (sources and page), 2026-12-05 22:02 UTC
 
 The same number must read the same everywhere it appears. Each row: what was compared, what it says, what it should say.
 
@@ -107,13 +107,14 @@ The same number must read the same everywhere it appears. Each row: what was com
 | props kicker constants on the page = props_backtest9.csv (fitted team blends) | {'kick_points': [2.4861, 0.1843, 0.1489], 'field_goals': [1.0165, 0.1757, 0.0155 | {'kick_points': [2.4861, 0.1843, 0.1489], 'field_goals': [1.0165, 0.1757, 0.0155 | yes |
 | props count backtests on the page = props_by_season.csv (the adopted rule, walk-forward, league averages as of each game; within 0.0002) | {'rec_catches': [1.44, 1.36], 'rec_td_ll': [0.5104, 0.4873], 'rush_td_ll': [0.58 | {'rec_catches': [1.44, 1.36], 'rec_td_ll': [0.5104, 0.4873], 'rush_td_ll': [0.58 | yes |
 | props count constants = props_backtest5.csv | {'rec_catch': 'K 25', 'rec_td': 'K 200, margin coefficient 0.020 per point', 'pa | {'rec_catch': 'K 25', 'rec_td': 'K 200, margin coefficient 0.020 per point', 'pa | yes |
-| picks file flags = tracker rows (games) | ['2026_13_JAX_CHI'] | ['2026_13_JAX_CHI'] | yes |
-| picks file flags = tracker rows (bets) | ['JAX +3'] | ['JAX +3'] | yes |
-| picks file stakes = tracker stakes | [1.51] | [1.51] | yes |
+| picks file flags = tracker rows (games) | [] | [] | yes |
+| picks file flags = tracker rows (bets) | [] | [] | yes |
+| picks file stakes = tracker stakes | [] | [] | yes |
 | picks markdown names the live cut | True | True | yes |
 | picks markdown header records (tuning, held out, untouched) | 80-52 38-17 67-54 | 80-52 38-17 67-54 | yes |
 | line watch: every source ran without an error on the newest snapshot | oddsapi: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4 | no error | NO |
-| published page size under 60 MB (the cap is 64 MB a version) | 60.0 MB | under 60 MB | yes |
+| prop lines: book names resolve to rostered players (99%+) | 100.0% | 99% or more | yes |
+| published page size under 60 MB (the cap is 64 MB a version) | 59.2 MB | under 60 MB | yes |
 | live check: injuries, starters and forecasts pulled without an error | no error | no error | yes |
 | the page's freshness limits (fresh.js late_h) = nflmodel/pulls.py LATE_H | {'every_run': 2.0, 'model': 96.0} | {'every_run': 2.0, 'model': 96.0} | yes |
 | docs section 4 effects table: QB points per unit = the fit that priced the week (pred_v3) | +17.944 | +17.944 | yes |
@@ -124,12 +125,12 @@ The same number must read the same everywhere it appears. Each row: what was com
 | 2025 All-Pros (not linemen) rank in the top half of their group | all in the top half | all in the top half | yes |
 | player tables built after the tables they read (none stale) | in order | in order | yes |
 | snap counts matched to a player by id (PFR id, else a name unique on that team's roster), worst position group | 99.7% (2025 RB) | 99% or more | yes |
-| This week's pull times = the newest rows in the line and prop logs | {'espn': '2026-12-04T09:37Z', 'oddsapi': '2026-10-22T21:26Z', 'props': '2026-10- | {'espn': '2026-12-04T09:37Z', 'oddsapi': '2026-10-22T21:26Z', 'props': '2026-10- | yes |
+| This week's pull times = the newest rows in the line and prop logs | {'espn': '2026-12-05T21:44Z', 'oddsapi': '2026-10-22T21:26Z', 'props': '2026-10- | {'espn': '2026-12-05T21:44Z', 'oddsapi': '2026-10-22T21:26Z', 'props': '2026-10- | yes |
 | season simulation's equation on the as-of profiles rebuilds the equation's expected points for the week being priced (the blend's pull excluded) (28 sides, worst gap in points) | 0.0 | 0.01 or under | yes |
 | calibration: calibrated home win chance (p_home_cal, the cards' figure) by decile = the home win rate (regular season, per window and pooled, each season with the fit in force for it; buckets of 150+ games within 2.5 SE) | all within | all within | yes |
 | calibration: calibrated cover chance by band of the edge = the cover rate of the model's side (2019 on, the calibration window, and pooled; buckets of 150+ games within 2.5 SE) | all within | all within | yes |
 | calibration: calibrated over chance (p_over_cal, the cards' figure) by decile = the over rate (regular season, per window and pooled, each season with the fit in force for it; buckets of 150+ games within 2.5 SE) | all within | all within | yes |
-| every step of the newest weekly run finished (2026-12-04 09:34 UTC, 47 steps so far) | props: RuntimeError: on_upcast=True)
+| every step of the newest weekly run finished (2026-12-05 21:40 UTC, 40 steps so far) | props: RuntimeError: on_upcast=True)
          ^^^^^^^^^^^^^^^^^^^^^; tie check ( | all ok | NO |
 | the model's numbers for past seasons reproduce the previous commit's | skipped: the code that builds the data changed since the last build | skipped: the code that builds the data changed since the last build | yes |
 | the trees' numbers in pred_v3 = their stored fits (trees_cache.parquet; worst gap, team-games without one) | 0.00e+00; 0 | 1e-9 or under; 0 | yes |
@@ -150,13 +151,13 @@ The same number must read the same everywhere it appears. Each row: what was com
 | page flag threshold = picks threshold | 4.0 | 4.0 | yes |
 | report records: spread flag and totals flag = the rule records' three windows added up | [[185, 123], [411, 312]] | [[185, 123], [411, 312]] | yes |
 | Bets tab closing line value (week.js clv) = nflmodel.clv.page_payload | [[{"avg_clv_prob": -0.0014, "avg_clv_pts": 0.23, "beat": 5, "beat_share": 0.385, | [[{"avg_clv_prob": -0.0014, "avg_clv_pts": 0.23, "beat": 5, "beat_share": 0.385, | yes |
-| report injury lines add up to the model's injury inputs (every unplayed game, within 0.05) | [] | [] | yes |
-| card breakdowns rebuild the expected points from the page's files (28 sides, worst gap in points) | 0.001 | 0.01 or under | yes |
-| game-log model inputs rebuild the expected points from the team files (120 sides, worst gap in points) | 0.587 | 0.01 or under | NO |
-| cards' newest line snapshot = the line log's newest snapshot for the cards' games | 2026-12-04T09-37-00Z | 2026-12-04T09-37-00Z | yes |
-| cards' Vegas win chance uses the line log's newest moneyline snapshot | 2026-12-04T09-37-00Z | 2026-12-04T09-37-00Z | yes |
+| report injury lines add up to the model's injury inputs (every unplayed game, within 0.05) | ['2026_13_LAC_TB TB: inputs -0.55, players -0.40', '2026_13_MIA_DEN DEN: inputs  | [] | NO |
+| card breakdowns rebuild the expected points from the page's files (28 sides, worst gap in points) | 0.0 | 0.01 or under | yes |
+| game-log model inputs rebuild the expected points from the team files (120 sides, worst gap in points) | 0.001 | 0.01 or under | yes |
+| cards' newest line snapshot = the line log's newest snapshot for the cards' games | 2026-12-05T21-44-06Z | 2026-12-05T21-44-06Z | yes |
+| cards' Vegas win chance uses the line log's newest moneyline snapshot | 2026-12-05T21-44-06Z | 2026-12-05T21-44-06Z | yes |
 | card calibration on the page reproduces the run's calibrated cover odds at the run's line (worst gap) | 0.00045 | 0.0006 or under | yes |
-| card calibrated over chance = week.js cal.over on the card's raw over chance (worst gap) | 0.00018 | 0.0006 or under | yes |
+| card calibrated over chance = week.js cal.over on the card's raw over chance (worst gap) | 0.00021 | 0.0006 or under | yes |
 | card calibrated win chance = week.js cal.home on the card's raw win chance (worst gap) | 0.0 | 0.0006 or under | yes |
 | page week = picks file (games) | ['2026_13_BUF_NE', '2026_13_CAR_MIN', '2026_13_CIN_CLE', '2026_13_DAL_SEA', '202 | ['2026_13_BUF_NE', '2026_13_CAR_MIN', '2026_13_CIN_CLE', '2026_13_DAL_SEA', '202 | yes |
 | page week = picks file (model spread) | 0.0 | 0.0 | yes |
@@ -164,17 +165,17 @@ The same number must read the same everywhere it appears. Each row: what was com
 | QB-out check: the injury load behind the QB swaps ran without an error | ok | ok | yes |
 | this week's QB swaps (starter ruled out -> QB priced) = the cards' QB names | [] | [] | yes |
 | card ML chart open and newest (home ML, away ML, home no-vig %) = the consensus log's opening and newest moneylines | {} | {} | yes |
-| card line = the lines log's consensus now (newest snapshot per game before kickoff, median across sources, to the half point) | {'2026_13_DET_ATL': [-5.5, 54.5], '2026_13_JAX_CHI': [3.0, 44.5], '2026_13_CIN_C | {'2026_13_DET_ATL': [-5.5, 54.5], '2026_13_JAX_CHI': [3.0, 44.5], '2026_13_CIN_C | yes |
+| card line = the lines log's consensus now (newest snapshot per game before kickoff, median across sources, to the half point) | {'2026_13_DET_ATL': [-6.5, 53.5], '2026_13_JAX_CHI': [3.0, 43.5], '2026_13_CIN_C | {'2026_13_DET_ATL': [-6.5, 53.5], '2026_13_JAX_CHI': [3.0, 43.5], '2026_13_CIN_C | yes |
 | no unplayed game priced on the schedule's line while the lines log has rows for it (2 Oct 2026) | [] | [] | yes |
 | card edges = model minus the card's line (spread and total, worst gap) | 0.0 | 0.002 or under | yes |
-| card chances (win, cover, over) = the model's fit priced at the card's line (worst gap; three decimals on the page) | 0.00047 | 0.0010 or under | yes |
-| card flag = the flag rule on the card's edge (side flagged, weeks 1 to 17) | {'2026_13_KC_LA': '', '2026_13_DET_ATL': '', '2026_13_JAX_CHI': 'JAX', '2026_13_ | {'2026_13_KC_LA': '', '2026_13_DET_ATL': '', '2026_13_JAX_CHI': 'JAX', '2026_13_ | yes |
+| card chances (win, cover, over) = the model's fit priced at the card's line (worst gap; three decimals on the page) | 0.0007 | 0.0010 or under | yes |
+| card flag = the flag rule on the card's edge (side flagged, weeks 1 to 17) | {'2026_13_KC_LA': '', '2026_13_DET_ATL': '', '2026_13_JAX_CHI': '', '2026_13_CIN | {'2026_13_KC_LA': '', '2026_13_DET_ATL': '', '2026_13_JAX_CHI': '', '2026_13_CIN | yes |
 | page week = the picks week (the earliest week with a game not yet in every source) | [2026, 13] | [2026, 13] | yes |
 | every week before the picks week is complete (score, play-by-play, player stats, snap counts, charting for every game) | [] | [] | yes |
 | week.js carries no coming week (28 Sep 2026: none is shown until the week before it is complete) | None | None | yes |
 | card totals flag = an under at a 55%+ chance on the card's own over chance (p_over_emp) | {'2026_13_KC_LA': False, '2026_13_DET_ATL': True, '2026_13_JAX_CHI': True, '2026 | {'2026_13_KC_LA': False, '2026_13_DET_ATL': True, '2026_13_JAX_CHI': True, '2026 | yes |
-| card recorded bet = the tracker's logged picks (game, bet) | ['2026_13_JAX_CHI JAX +3'] | ['2026_13_JAX_CHI JAX +3'] | yes |
-| card Vegas win chance = the newest moneyline snapshot, vig removed per book, averaged (worst gap; games missing one side) | 0.0005; 0 | 0.0006 or under; 0 | yes |
+| card recorded bet = the tracker's logged picks (game, bet) | [] | [] | yes |
+| card Vegas win chance = the newest moneyline snapshot, vig removed per book, averaged (worst gap; games missing one side) | 0.0004; 0 | 0.0006 or under; 0 | yes |
 | each card's run history ends with the run that priced it (model spread and total) | all | all | yes |
 | season file's chance in each game of the week = the card's raw model win chance, p_home (one function, three decimals; the card displays it calibrated) | all equal | all equal | yes |
 | season file's books = the newest futures pull | True | True | yes |
@@ -184,15 +185,15 @@ The same number must read the same everywhere it appears. Each row: what was com
 | live results: ESPN's final = nflverse's score where nflverse has it | [] | [] | yes |
 | live results: each final's spread, total and winner calls re-graded from its score and close | [] | [] | yes |
 | live results: each final's spread and total calls re-graded from its score and the opening line | [] | [] | yes |
-| live results: the week's records against the opener = the finals' open calls recounted | ['5-8-3', '11-5'] | ['5-8-3', '11-5'] | yes |
-| live results: status and score of every game = the saved ESPN scoreboard | {'GB@LA': ('final', 26, 13), 'CHI@DET': ('final', 35, 39), 'PHI@DAL': ('final',  | {'GB@LA': ('final', 26, 13), 'CHI@DET': ('final', 35, 39), 'PHI@DAL': ('final',  | yes |
-| play-by-play: one game per started game with a saved ESPN summary | ['2026_12_ATL_MIN', '2026_12_BAL_HOU', '2026_12_CAR_TB', '2026_12_CHI_DET', '202 | ['2026_12_ATL_MIN', '2026_12_BAL_HOU', '2026_12_CAR_TB', '2026_12_CHI_DET', '202 | yes |
+| live results: the week's records against the opener = the finals' open calls recounted | ['0-0', '0-0'] | ['0-0', '0-0'] | yes |
+| live results: status and score of every game = the saved ESPN scoreboard | {'KC@LA': ('final', 10, 17), 'DET@ATL': ('scheduled', None, None), 'JAX@CHI': (' | {'KC@LA': ('final', 10, 17), 'DET@ATL': ('scheduled', None, None), 'JAX@CHI': (' | yes |
+| play-by-play: one game per started game with a saved ESPN summary | ['2026_13_KC_LA'] | ['2026_13_KC_LA'] | yes |
 | play-by-play: drives, plays, scoring plays and win-probability points per game = the saved summary re-parsed | [] | [] | yes |
 | play-by-play: a final's score in the summary = the scoreboard's | [] | [] | yes |
 | play-by-play: a final's last scoring play carries the final score | [] | [] | yes |
 | props game script (volume margin and total, kicker implied total) = the game model's expected points (pred_v3) | [] | [] | yes |
 | props: one book line per player-stat (the card's takeaways and the props table read the same one) | [] | [] | yes |
-| page live table = tracker (pending model rows) | ['JAX +3'] | ['JAX +3'] | yes |
+| page live table = tracker (pending model rows) | [] | [] | yes |
 | page rules: the flag's cut, the totals flag, the last week bet = picks.py | [4.0, {'prob': 0.55, 'side': 'under'}, 17] | [4.0, {'prob': 0.55, 'side': 'under'}, 17] | yes |
 | page rules: break-even at the default price = picks.break_even | [0.5238, -110.0] | [0.5238, -110.0] | yes |
 | page rules: backtest windows = picks.WINDOWS (with the words the reports use) | [('2015-18', 2015, 2018, 'untouched'), ('2019-22', 2019, 2022, 'tuning'), ('2023 | [('2015-18', 2015, 2018, 'untouched'), ('2019-22', 2019, 2022, 'tuning'), ('2023 | yes |
@@ -215,7 +216,7 @@ The same number must read the same everywhere it appears. Each row: what was com
 | backtest.js calibrated over chance = picks.over_calibrations as of each season, on the file's own raw chance (worst gap) | 5e-07 | 0.00001 or under | yes |
 | week.js home win calibration (cal.home) = picks.home_calibration for the week (a, b, from, before, n, clip) | [-0.121843, 1.191609, 2015, 2026, 2885, 0.02] | [-0.121843, 1.191609, 2015, 2026, 2885, 0.02] | yes |
 | week.js teaser calibration (cal.tease) = picks.tease_calibration for the week (spread a, b, n; total a, b, n; pts, from, before, clip) | [-0.094867, 1.0, 2868, 0.59139, 0.257638, 2859, 6.0, 2015, 2026, 0.02] | [-0.094867, 1.0, 2868, 0.59139, 0.257638, 2859, 6.0, 2015, 2026, 0.02] | yes |
-| every card's teased chances (tease_spread_raw/cal, tease_total_raw/cal) rebuild from its edge, its fit's sigma and the week's calibration (worst gap; blank exactly when there is no line or no edge) | 1.52e-05 | 0.0001 or under | yes |
+| every card's teased chances (tease_spread_raw/cal, tease_total_raw/cal) rebuild from its edge, its fit's sigma and the week's calibration (worst gap; blank exactly when there is no line or no edge) | 1.33e-05 | 0.0001 or under | yes |
 | backtest.js calibrated home win chance = picks.home_calibrations as of each season, on the file's own raw chance (worst gap) | 0.0 | 0.00001 or under | yes |
 | QB rating and offense rating overlap on the page = model.qb_overlap (the fit) | {'seasons': '2013 to 2025', 'n': 7124, 'corr': 0.751, 'qb_per_sd': 1.734, 'off_p | {'seasons': '2013 to 2025', 'n': 7124, 'corr': 0.751, 'qb_per_sd': 1.734, 'off_p | yes |
 | the page's noise figure = reports/audit.md's noise floor | True | True | yes |
@@ -230,7 +231,7 @@ The same number must read the same everywhere it appears. Each row: what was com
 | props record summary on the page = props.market_summary(props_vs_market.csv) | [{'stat': 'anytime_td', 'edge': 'all', 'n': 1069, 'wins': 600, 'losses': 469, 'p | [{'stat': 'anytime_td', 'edge': 'all', 'n': 1069, 'wins': 600, 'losses': 469, 'p | yes |
 | page rankings: QB replacement level | -0.12 | -0.12 | yes |
 | season odds are for the week being priced | 2026 13 | 2026 13 | yes |
-| season odds on the page = reports/season_odds.csv (teams; Super Bowl, division and playoff odds) | [32, [0.2268, 0.2186, 0.1046, 0.0849, 0.0663, 0.0604, 0.0499, 0.0431, 0.0392, 0. | [32, [0.2268, 0.2186, 0.1046, 0.0849, 0.0663, 0.0604, 0.0499, 0.0431, 0.0392, 0. | yes |
+| season odds on the page = reports/season_odds.csv (teams; Super Bowl, division and playoff odds) | [32, [0.2279, 0.2186, 0.1017, 0.0862, 0.0667, 0.0605, 0.0495, 0.0433, 0.0394, 0. | [32, [0.2279, 0.2186, 0.1017, 0.0862, 0.0667, 0.0605, 0.0495, 0.0433, 0.0394, 0. | yes |
 | season odds add up (one champion, two conference champions, eight division winners, the playoff field, the byes) | {'champion': 1.0, 'conference': 2.0, 'division': 8.0, 'playoffs': 14.0, 'byes':  | {'champion': 1.0, 'conference': 2.0, 'division': 8.0, 'playoffs': 14.0, 'byes':  | yes |
 | expected wins across the league = regular-season games (every game gives one win, a tie half each) | 272.0 | 272.0 | yes |
 | season wins on the page = record + the chance in each game left (worst team, wins) | 0.029 | 0.1 or under | yes |
@@ -241,7 +242,7 @@ The same number must read the same everywhere it appears. Each row: what was com
 | Bets tab: cover_cal on the page = reports/cover_calibration.csv (rows) | 28 | 28 | yes |
 | Bets tab: cal_start on the page = reports/calibration_start.csv (rows) | 7 | 7 | yes |
 | sizing backtest flag records = the rule records on the Bets tab (2019-22, 2023-25) | ['80-52', '38-17'] | ['80-52', '38-17'] | yes |
-| player season totals on the page = reports/player_season_totals.csv (rows, projected yards, breakouts) | [298, 199773.4, 12] | [298, 199773.4, 12] | yes |
+| player season totals on the page = reports/player_season_totals.csv (rows, projected yards, breakouts) | [298, 199699.4, 12] | [298, 199699.4, 12] | yes |
 | player season backtest on the page = reports/player_season_backtest.csv (rows) | 66 | 66 | yes |
 | standing check: QB priced on every unplayed picks-week side is not ruled out (Out, Doubtful, off the active roster) | ok | ok | yes |
 | standing check: qb_out = 1 only when last game's starting QB is ruled out (picks week) | ok | ok | yes |
@@ -265,4 +266,4 @@ The same number must read the same everywhere it appears. Each row: what was com
 | standing check: one unit a bet: no Kelly stake or stake_pct on the page or in the picks file | ok | ok | yes |
 | standing check: appended logs: every row has the header's fields (rule_history, pred_history, the bet trackers) | ok | ok | yes |
 
-Result: FAIL (253 of 259 tie)
+Result: FAIL (254 of 260 tie)

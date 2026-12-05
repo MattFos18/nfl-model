@@ -22,7 +22,7 @@ The tables the model reads, checked for shape before pricing (nflmodel/data_chec
 | games: every played game has play-by-play (36 h grace after kickoff) | yes | 0 past the grace |
 | games: neutral-site and overseas games at their real stadium and roof (venues.py) | yes | 0 games |
 | games: kickoff wind 40 mph or under | yes | 0 games |
-| forecasts: every played outdoor US game since 2015 has its wind, temperature and rain readings | yes | 2249 games: 0 partial, 1 missing (warning); missing: 2026_12_WAS_ARI |
-| forecasts: every unplayed outdoor game inside the live window (66 h) has wind, temperature and rain | yes | 8 games; 8 short (warning): 2026_13_BUF_NE (no wind, temperature, rain), 2026_13_CIN_CLE (no wind, temperature, rain), 2026_13_HOU_PIT (no wind, temperature, rain), 2026_13_JAX_CHI (no wind, temperature, rain), 2026_13_LAC_TB (no wind, temperature, rain), 2026_13_MIA_DEN (no wind, temperature, rain) |
+| forecasts: every played outdoor US game since 2015 has its wind, temperature and rain readings | yes | 2249 games: 0 partial, 0 missing |
+| forecasts: every unplayed outdoor game inside the live window (66 h) has wind, temperature and rain | yes | 9 games; 9 short (warning): 2026_13_BUF_NE (no wind, temperature, rain), 2026_13_CIN_CLE (no wind, temperature, rain), 2026_13_DAL_SEA (no wind, temperature, rain), 2026_13_HOU_PIT (no wind, temperature, rain), 2026_13_JAX_CHI (no wind, temperature, rain), 2026_13_LAC_TB (no wind, temperature, rain) |
 
 Result: PASS (20 of 20)

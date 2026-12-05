@@ -1,17 +1,15 @@
 game_id,status,detail,home_score,away_score,close_spread,close_total,model_spread,model_total,priced_at,spread_call,spread_result,total_call,total_result,winner_call,winner_result,open_spread,open_total,spread_call_open,spread_result_open,total_call_open,total_result_open,checked
-2026_12_GB_LA,final,Final,26,13,2.5,44.5,2.085,49.406,2026-11-24 20:29 UTC,GB,loss,Over,loss,LA,win,2.5,44.5,GB,loss,Over,loss,2026-12-04 09:39 UTC
-2026_12_CHI_DET,final,Final,35,39,-2.5,55.5,3.467,50.988,2026-11-24 20:29 UTC,DET,loss,Under,loss,DET,loss,-2.5,55.5,DET,loss,Under,loss,2026-12-04 09:39 UTC
-2026_12_PHI_DAL,final,Final,38,39,8.5,47.5,9.493,49.399,2026-11-24 20:29 UTC,DAL,loss,Over,win,DAL,loss,8.5,47.5,DAL,loss,Over,win,2026-12-04 09:39 UTC
-2026_12_KC_BUF,final,Final,13,10,3.0,47.5,3.536,41.445,2026-11-24 20:29 UTC,BUF,push,Under,win,BUF,win,3.0,47.5,BUF,push,Under,win,2026-12-04 09:39 UTC
-2026_12_DEN_PIT,final,Final,27,5,-4.5,36.5,0.209,35.677,2026-11-27 01:37 UTC,PIT,win,Under,win,PIT,win,-3.0,38.5,PIT,win,Under,win,2026-12-04 09:39 UTC
-2026_12_NO_CIN,final,Final,19,9,9.5,48.5,9.706,42.675,2026-11-28 21:29 UTC,CIN,win,Under,win,CIN,win,10.0,50.5,NO,push,Under,win,2026-12-04 09:39 UTC
-2026_12_NYG_IND,final,Final,30,34,-5.5,41.5,-1.23,44.471,2026-11-28 21:29 UTC,IND,win,Over,win,NYG,win,-6.5,41.5,IND,win,Over,win,2026-12-04 09:39 UTC
-2026_12_NYJ_MIA,final,Final,12,23,-5.5,39.5,-2.681,40.581,2026-11-28 21:29 UTC,MIA,loss,Over,loss,NYJ,win,-3.5,40.5,MIA,loss,Over,loss,2026-12-04 09:39 UTC
-2026_12_ATL_MIN,final,Final,28,14,7.0,41.5,8.082,43.169,2026-11-28 21:29 UTC,MIN,win,Over,win,MIN,win,7.0,42.5,MIN,win,Over,loss,2026-12-04 09:39 UTC
-2026_12_TEN_JAX,final,Final,37,20,14.0,48.5,14.573,47.122,2026-11-28 21:29 UTC,JAX,win,Under,loss,JAX,win,14.5,47.5,JAX,win,Under,loss,2026-12-04 09:39 UTC
-2026_12_BAL_HOU,final,Final/OT,26,23,6.5,47.5,7.397,47.618,2026-11-28 21:29 UTC,HOU,loss,Over,win,HOU,win,6.5,47.5,HOU,loss,Over,win,2026-12-04 09:39 UTC
-2026_12_NE_LAC,final,Final,10,35,-3.0,35.5,0.107,40.361,2026-11-28 21:29 UTC,LAC,loss,Over,win,LAC,loss,1.5,35.5,NE,win,Over,win,2026-12-04 09:39 UTC
-2026_12_WAS_ARI,final,Final,17,27,-6.0,42.5,-5.477,48.562,2026-11-29 21:07 UTC,ARI,loss,Over,win,WAS,win,-7.5,42.5,ARI,loss,Over,win,2026-12-04 09:39 UTC
-2026_12_SEA_SF,final,Final,20,17,-1.5,40.5,-0.052,35.14,2026-11-29 21:07 UTC,SF,win,Under,win,SEA,loss,3.0,46.5,SEA,push,Under,win,2026-12-04 09:39 UTC
-2026_12_LV_CLE,final,Final,13,16,6.0,37.5,6.778,37.792,2026-11-29 21:07 UTC,CLE,loss,Over,loss,CLE,loss,4.5,41.5,CLE,loss,Under,win,2026-12-04 09:39 UTC
-2026_12_CAR_TB,final,Final,20,38,3.0,43.5,3.578,45.026,2026-11-29 21:07 UTC,TB,loss,Over,win,TB,loss,3.0,43.5,TB,loss,Over,win,2026-12-04 09:39 UTC
+2026_13_KC_LA,final,Final,10.0,17.0,1.5,43.5,-1.092,47.549,2026-12-04 09:34 UTC,KC,win,Over,loss,KC,win,,,,,,,2026-12-05 21:46 UTC
+2026_13_DET_ATL,scheduled,12/6 - 1:00 PM EST,,,-6.5,53.5,-6.459,50.445,2026-12-04 09:34 UTC,ATL,,Under,,DET,,-5.5,54.5,DET,,Under,,2026-12-05 21:46 UTC
+2026_13_JAX_CHI,scheduled,12/6 - 1:00 PM EST,,,3.0,43.5,-1.273,39.585,2026-12-04 09:34 UTC,JAX,,Under,,JAX,,3.0,44.5,JAX,,Under,,2026-12-05 21:46 UTC
+2026_13_CIN_CLE,scheduled,12/6 - 1:00 PM EST,,,-7.0,40.5,-7.235,37.351,2026-12-04 09:34 UTC,CIN,,Under,,CIN,,-7.0,42.5,CIN,,Under,,2026-12-05 21:46 UTC
+2026_13_WAS_TEN,scheduled,12/6 - 1:00 PM EST,,,-3.5,42.5,-5.138,39.939,2026-12-04 09:34 UTC,WAS,,Under,,WAS,,-3.5,43.5,WAS,,Under,,2026-12-05 21:46 UTC
+2026_13_GB_NO,scheduled,12/6 - 1:00 PM EST,,,-5.5,43.5,-5.802,45.342,2026-12-04 09:34 UTC,GB,,Over,,GB,,-5.5,43.5,GB,,Over,,2026-12-05 21:46 UTC
+2026_13_SF_NYG,scheduled,12/6 - 1:00 PM EST,,,-7.0,46.5,-5.388,48.099,2026-12-04 09:34 UTC,NYG,,Over,,SF,,-6.5,46.5,NYG,,Over,,2026-12-05 21:46 UTC
+2026_13_LAC_TB,scheduled,12/6 - 1:00 PM EST,,,6.0,41.5,4.761,41.973,2026-12-04 09:34 UTC,LAC,,Over,,TB,,6.0,41.5,LAC,,Over,,2026-12-05 21:46 UTC
+2026_13_MIA_DEN,scheduled,12/6 - 4:05 PM EST,,,16.5,36.5,14.453,37.838,2026-12-04 09:34 UTC,MIA,,Over,,DEN,,16.5,36.5,MIA,,Over,,2026-12-05 21:46 UTC
+2026_13_PHI_ARI,scheduled,12/6 - 4:05 PM EST,,,-3.5,37.5,-2.707,43.474,2026-12-04 09:34 UTC,ARI,,Over,,PHI,,-4.5,38.5,ARI,,Over,,2026-12-05 21:46 UTC
+2026_13_CAR_MIN,scheduled,12/6 - 4:25 PM EST,,,7.0,44.5,5.049,45.959,2026-12-04 09:34 UTC,CAR,,Over,,MIN,,7.0,44.5,CAR,,Over,,2026-12-05 21:46 UTC
+2026_13_BUF_NE,scheduled,12/6 - 4:25 PM EST,,,-8.5,44.5,-8.637,44.778,2026-12-04 09:34 UTC,BUF,,Over,,BUF,,-8.5,44.5,BUF,,Over,,2026-12-05 21:46 UTC
+2026_13_HOU_PIT,scheduled,12/6 - 8:20 PM EST,,,-1.5,36.5,-0.741,40.863,2026-12-04 09:34 UTC,PIT,,Over,,HOU,,-2.5,37.5,PIT,,Over,,2026-12-05 21:46 UTC
+2026_13_DAL_SEA,scheduled,12/7 - 8:15 PM EST,,,7.0,51.5,4.354,49.62,2026-12-04 09:34 UTC,DAL,,Under,,SEA,,6.5,51.5,DAL,,Under,,2026-12-05 21:46 UTC

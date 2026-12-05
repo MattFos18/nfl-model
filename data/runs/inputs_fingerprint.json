@@ -34,7 +34,7 @@
 ],
 "2026_13_LAC_TB": [
 "00-0034855",
-"00-0040464",
+"00-0036355",
 "2026-12-06 13:00"
 ],
 "2026_13_WAS_TEN": [
@@ -43,7 +43,7 @@
 "2026-12-06 13:00"
 ],
 "2026_13_PHI_ARI": [
-"00-0041561",
+"00-0039577",
 "00-0039398",
 "2026-12-06 16:05"
 ],
@@ -77,12 +77,12 @@
 [
 "ARI",
 "Bam Knight",
-"Doubtful"
+"Out"
 ],
 [
 "ARI",
 "Carson Beck",
-"Doubtful"
+"Out"
 ],
 [
 "ARI",
@@ -96,7 +96,22 @@
 ],
 [
 "ATL",
+"Billy Bowman Jr.",
+"Out"
+],
+[
+"ATL",
 "Delarrin Turner-Yell",
+"Out"
+],
+[
+"ATL",
+"Divine Deablo",
+"Doubtful"
+],
+[
+"ATL",
+"Jahan Dotson",
 "Out"
 ],
 [
@@ -131,7 +146,12 @@
 ],
 [
 "CIN",
-"Oren Burks",
+"Demetrius Knight Jr.",
+"Out"
+],
+[
+"CLE",
+"Derek Barnett",
 "Out"
 ],
 [
@@ -140,8 +160,23 @@
 "Out"
 ],
 [
+"CLE",
+"Malachi Corley",
+"Out"
+],
+[
+"DAL",
+"KaVontae Turpin",
+"Out"
+],
+[
 "DAL",
 "Malachi Lawrence",
+"Out"
+],
+[
+"DAL",
+"Malik Davis",
 "Out"
 ],
 [
@@ -156,12 +191,12 @@
 ],
 [
 "DEN",
-"RJ Harvey",
+"Sai'vion Jones",
 "Out"
 ],
 [
-"DEN",
-"Sai'vion Jones",
+"DET",
+"Ennis Rakestraw Jr.",
 "Out"
 ],
 [
@@ -172,6 +207,11 @@
 [
 "DET",
 "Jack Campbell",
+"Out"
+],
+[
+"DET",
+"Malcolm Rodriguez",
 "Out"
 ],
 [
@@ -192,7 +232,32 @@
 [
 "HOU",
 "Danielle Hunter",
-"Doubtful"
+"Out"
+],
+[
+"HOU",
+"Jacob Hummel",
+"Out"
+],
+[
+"HOU",
+"Jake Hansen",
+"Out"
+],
+[
+"HOU",
+"Jake Hummel",
+"Out"
+],
+[
+"HOU",
+"Kayshon Boutte",
+"Out"
+],
+[
+"HOU",
+"Nikko Remigio",
+"Out"
 ],
 [
 "JAX",
@@ -201,7 +266,12 @@
 ],
 [
 "JAX",
-"Caleb Ransaw",
+"Bhayshul Tuten",
+"Out"
+],
+[
+"JAX",
+"Brenton Strange",
 "Out"
 ],
 [
@@ -211,7 +281,17 @@
 ],
 [
 "JAX",
+"Parker Washington",
+"Out"
+],
+[
+"JAX",
 "Walker Little",
+"Out"
+],
+[
+"JAX",
+"Wyatt Milum",
 "Out"
 ],
 [
@@ -271,16 +351,6 @@
 ],
 [
 "LA",
-"Davante Adams",
-"Out"
-],
-[
-"LA",
-"Davis Allen",
-"Out"
-],
-[
-"LA",
 "Desjuan Johnson",
 "Out"
 ],
@@ -296,6 +366,21 @@
 ],
 [
 "LAC",
+"Brenen Thompson",
+"Out"
+],
+[
+"LAC",
+"Daiyan Henley",
+"Out"
+],
+[
+"LAC",
+"Derius Davis",
+"Out"
+],
+[
+"LAC",
 "Derwin James Jr.",
 "Out"
 ],
@@ -307,11 +392,31 @@
 [
 "LAC",
 "Kimani Vidal",
-"Doubtful"
+"Out"
+],
+[
+"LAC",
+"Logan Taylor",
+"Out"
 ],
 [
 "LAC",
 "Rashawn Slater",
+"Out"
+],
+[
+"MIA",
+"Austin Jackson",
+"Out"
+],
+[
+"MIA",
+"Bradley Pinion",
+"Out"
+],
+[
+"MIA",
+"Jared Wayne",
 "Out"
 ],
 [
@@ -330,18 +435,33 @@
 "Out"
 ],
 [
+"MIN",
+"Blake Cashman",
+"Out"
+],
+[
+"MIN",
+"Isaiah Rodgers",
+"Out"
+],
+[
 "NE",
 "A.J. Brown",
 "Out"
 ],
 [
 "NE",
-"Drake Maye",
+"Carlton Davis III",
 "Out"
 ],
 [
 "NE",
-"Romeo Doubs",
+"Christian Barmore",
+"Out"
+],
+[
+"NE",
+"Drake Maye",
 "Out"
 ],
 [
@@ -356,8 +476,28 @@
 ],
 [
 "NYG",
+"Cam Skattebo",
+"Out"
+],
+[
+"NYG",
+"Jaxson Dart",
+"Out"
+],
+[
+"NYG",
 "Korie Black",
 "Out"
+],
+[
+"NYG",
+"Tavierre Thomas",
+"Out"
+],
+[
+"NYG",
+"Tyrone Tracy Jr.",
+"Doubtful"
 ],
 [
 "NYG",
@@ -367,11 +507,36 @@
 [
 "PHI",
 "Dallas Goedert",
+"Out"
+],
+[
+"PHI",
+"Jalen Hurts",
+"Out"
+],
+[
+"PHI",
+"Jonathan Jones",
+"Out"
+],
+[
+"PHI",
+"Marcus Epps",
+"Out"
+],
+[
+"PHI",
+"Tank Bigsby",
 "Doubtful"
 ],
 [
 "PHI",
 "Tank Bigsby",
+"Out"
+],
+[
+"PIT",
+"Brandin Echols",
 "Out"
 ],
 [
@@ -385,6 +550,11 @@
 "Out"
 ],
 [
+"PIT",
+"Jack Sawyer",
+"Out"
+],
+[
 "SEA",
 "Chris Stoll",
 "Out"
@@ -395,23 +565,28 @@
 "Out"
 ],
 [
+"SEA",
+"Jadarian Price",
+"Out"
+],
+[
 "SF",
 "De'Zhaun Stribling",
 "Out"
 ],
 [
 "SF",
-"Dominick Puni",
-"Doubtful"
-],
-[
-"TB",
-"Benjamin Morrison",
+"Deebo Samuel Sr.",
 "Out"
 ],
 [
 "TB",
-"Jalen McMillan",
+"Antoine Winfield Jr.",
+"Out"
+],
+[
+"TB",
+"Benjamin Morrison",
 "Out"
 ],
 [
@@ -426,7 +601,17 @@
 ],
 [
 "TEN",
-"Fernando Carmona",
+"Chandler Zavala",
+"Out"
+],
+[
+"TEN",
+"Chimere Dike",
+"Out"
+],
+[
+"TEN",
+"Dan Moore Jr.",
 "Out"
 ],
 [
@@ -436,22 +621,26 @@
 ],
 [
 "WAS",
+"Ale Kaho",
+"Out"
+],
+[
+"WAS",
+"Amik Robertson",
+"Out"
+],
+[
+"WAS",
 "Antonio Williams",
 "Out"
 ],
 [
 "WAS",
-"Dyami Brown",
+"Luke McCaffrey",
 "Out"
 ]
 ],
 "reports": [
-[
-"ARI",
-"Bam Knight",
-"",
-"Did Not Participate In Practice"
-],
 [
 "ARI",
 "Budda Baker",
@@ -460,20 +649,8 @@
 ],
 [
 "ARI",
-"Carson Beck",
-"",
-"Did Not Participate In Practice"
-],
-[
-"ARI",
-"Cody Simon",
-"",
-"Did Not Participate In Practice"
-],
-[
-"ARI",
 "Eku Leota",
-"",
+"Questionable",
 "Did Not Participate In Practice"
 ],
 [
@@ -487,12 +664,6 @@
 "Harrison Wallace III",
 "",
 "Full Participation in Practice"
-],
-[
-"ARI",
-"Harrison Wallace III",
-"Questionable (ESPN)",
-""
 ],
 [
 "ARI",
@@ -508,14 +679,8 @@
 ],
 [
 "ARI",
-"Jeremiyah Love",
-"",
-"Limited Participation in Practice"
-],
-[
-"ARI",
 "Jon Gaines II",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -533,7 +698,7 @@
 [
 "ARI",
 "Max Melton",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -545,8 +710,8 @@
 [
 "ARI",
 "Zaven Collins",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "ARI",
@@ -562,20 +727,8 @@
 ],
 [
 "ATL",
-"Billy Bowman Jr.",
-"",
-"Did Not Participate In Practice"
-],
-[
-"ATL",
-"Billy Bowman Jr.",
-"Questionable (ESPN)",
-""
-],
-[
-"ATL",
 "Cameron Thomas",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -587,7 +740,7 @@
 [
 "ATL",
 "DeMarcco Hellams",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -598,61 +751,49 @@
 ],
 [
 "ATL",
-"Divine Deablo",
-"",
-"Limited Participation in Practice"
-],
-[
-"ATL",
-"Jahan Dotson",
-"",
-"Did Not Participate In Practice"
-],
-[
-"ATL",
-"Jahan Dotson",
-"Questionable (ESPN)",
-""
-],
-[
-"ATL",
-"James Pearce Jr.",
+"Jake Matthews",
 "",
 "Limited Participation in Practice"
 ],
 [
 "ATL",
 "James Pearce Jr.",
-"Questionable (ESPN)",
-""
+"",
+"Full Participation in Practice"
 ],
 [
 "ATL",
 "Jawaan Taylor",
 "",
-"Did Not Participate In Practice"
+"Full Participation in Practice"
 ],
 [
 "ATL",
 "Kendal Daniels",
 "",
+"Full Participation in Practice"
+],
+[
+"ATL",
+"Matthew Bergeron",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
 "ATL",
-"Kendal Daniels",
+"Matthew Bergeron",
 "Questionable (ESPN)",
 ""
 ],
 [
 "ATL",
-"Matthew Bergeron",
-"",
-"Limited Participation in Practice"
+"Michael Penix Jr.",
+"Questionable",
+"Did Not Participate In Practice"
 ],
 [
 "ATL",
-"Matthew Bergeron",
+"Michael Penix Jr.",
 "Questionable (ESPN)",
 ""
 ],
@@ -665,7 +806,7 @@
 [
 "ATL",
 "Zachariah Branch",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -676,8 +817,14 @@
 ],
 [
 "BUF",
-"Christian Benford",
+"Bradley Chubb",
 "",
+"Limited Participation in Practice"
+],
+[
+"BUF",
+"Christian Benford",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -694,15 +841,21 @@
 ],
 [
 "BUF",
-"James Cook",
+"Ed Oliver",
 "",
 "Did Not Participate In Practice"
 ],
 [
 "BUF",
-"James Cook III",
-"Questionable (ESPN)",
-""
+"Greg Rousseau",
+"",
+"Limited Participation in Practice"
+],
+[
+"BUF",
+"James Cook",
+"",
+"Full Participation in Practice"
 ],
 [
 "BUF",
@@ -713,7 +866,7 @@
 [
 "BUF",
 "T.J. Sanders",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -723,10 +876,16 @@
 ""
 ],
 [
+"BUF",
+"Terrel Bernard",
+"",
+"Did Not Participate In Practice"
+],
+[
 "CAR",
 "Bobby Okereke",
-"",
-"Limited Participation in Practice"
+"Questionable",
+"Full Participation in Practice"
 ],
 [
 "CAR",
@@ -754,27 +913,21 @@
 ],
 [
 "CAR",
-"Darren Waller",
-"Questionable (ESPN)",
-""
+"Feleipe Franks",
+"Questionable",
+"Full Participation in Practice"
 ],
 [
 "CAR",
 "Feleipe Franks",
-"",
-"Full Participation in Practice"
+"Questionable (ESPN)",
+""
 ],
 [
 "CAR",
 "Jaelan Phillips",
 "",
 "Limited Participation in Practice"
-],
-[
-"CAR",
-"Jaelan Phillips",
-"Questionable (ESPN)",
-""
 ],
 [
 "CAR",
@@ -791,8 +944,8 @@
 [
 "CAR",
 "Monroe Freeling",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "CAR",
@@ -809,7 +962,7 @@
 [
 "CAR",
 "Rasheed Walker",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -825,12 +978,6 @@
 "Limited Participation in Practice"
 ],
 [
-"CAR",
-"Tommy Tremble",
-"Questionable (ESPN)",
-""
-],
-[
 "CHI",
 "Caleb Williams",
 "",
@@ -838,15 +985,9 @@
 ],
 [
 "CHI",
-"Colston Loveland",
-"",
-"Did Not Participate In Practice"
-],
-[
-"CHI",
 "Darnell Wright",
-"",
-"Limited Participation in Practice"
+"Questionable",
+"Did Not Participate In Practice"
 ],
 [
 "CHI",
@@ -859,12 +1000,6 @@
 "Elijah Hicks",
 "",
 "Full Participation in Practice"
-],
-[
-"CHI",
-"Elijah Hicks",
-"Questionable (ESPN)",
-""
 ],
 [
 "CHI",
@@ -875,13 +1010,13 @@
 [
 "CHI",
 "Hayden Large",
-"",
+"Questionable",
 "Full Participation in Practice"
 ],
 [
 "CHI",
 "Kyler Gordon",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -900,19 +1035,25 @@
 "CIN",
 "B.J. Hill",
 "",
-"Limited Participation in Practice"
-],
-[
-"CIN",
-"B.J. Hill",
-"Questionable (ESPN)",
-""
+"Did Not Participate In Practice"
 ],
 [
 "CIN",
 "Dalton Risner",
 "",
 "Full Participation in Practice"
+],
+[
+"CIN",
+"Demetrius Knight Jr.",
+"Questionable",
+"Limited Participation in Practice"
+],
+[
+"CIN",
+"Dexter Lawrence",
+"",
+"Did Not Participate In Practice"
 ],
 [
 "CIN",
@@ -923,20 +1064,26 @@
 [
 "CIN",
 "Joe Burrow",
-"",
-"Full Participation in Practice"
+"Questionable",
+"Limited Participation in Practice"
+],
+[
+"CIN",
+"Joe Burrow",
+"Questionable (ESPN)",
+""
 ],
 [
 "CIN",
 "Jonathan Allen",
 "",
-"Did Not Participate In Practice"
+"Limited Participation in Practice"
 ],
 [
 "CIN",
 "Tee Higgins",
-"",
-"Limited Participation in Practice"
+"Questionable",
+"Full Participation in Practice"
 ],
 [
 "CIN",
@@ -948,18 +1095,12 @@
 "CLE",
 "Austin Barber",
 "",
-"Limited Participation in Practice"
-],
-[
-"CLE",
-"Austin Barber",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "CLE",
 "Denzel Boston",
-"",
+"Questionable",
 "Did Not Participate In Practice"
 ],
 [
@@ -970,27 +1111,9 @@
 ],
 [
 "CLE",
-"Derek Barnett",
-"",
-"Did Not Participate In Practice"
-],
-[
-"CLE",
-"Derek Barnett",
-"Questionable (ESPN)",
-""
-],
-[
-"CLE",
 "Elgton Jenkins",
 "",
-"Limited Participation in Practice"
-],
-[
-"CLE",
-"Elgton Jenkins",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "CLE",
@@ -1001,26 +1124,14 @@
 [
 "CLE",
 "Harold Fannin Jr.",
-"",
+"Questionable",
 "Limited Participation in Practice"
-],
-[
-"CLE",
-"Harold Fannin Jr.",
-"Questionable (ESPN)",
-""
 ],
 [
 "CLE",
 "Jerry Jeudy",
 "",
 "Limited Participation in Practice"
-],
-[
-"CLE",
-"Jerry Jeudy",
-"Questionable (ESPN)",
-""
 ],
 [
 "CLE",
@@ -1030,39 +1141,27 @@
 ],
 [
 "CLE",
-"KC Concepcion",
-"Questionable (ESPN)",
-""
-],
-[
-"CLE",
-"Malachi Corley",
-"",
-"Did Not Participate In Practice"
-],
-[
-"CLE",
-"Malachi Corley",
-"Questionable (ESPN)",
-""
-],
-[
-"CLE",
 "Mason Graham",
 "",
-"Limited Participation in Practice"
-],
-[
-"CLE",
-"Mason Graham",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "CLE",
 "Tytus Howard",
 "",
-"Limited Participation in Practice"
+"Full Participation in Practice"
+],
+[
+"DAL",
+"Camden Brown",
+"",
+"Did Not Participate In Practice"
+],
+[
+"DAL",
+"Camden Brown",
+"Questionable (ESPN)",
+""
 ],
 [
 "DAL",
@@ -1108,15 +1207,9 @@
 ],
 [
 "DAL",
-"KaVontae Turpin",
-"Questionable (ESPN)",
-""
-],
-[
-"DAL",
 "LT Overton",
 "",
-"Limited Participation in Practice"
+"Did Not Participate In Practice"
 ],
 [
 "DAL",
@@ -1128,7 +1221,7 @@
 "DAL",
 "Malachi Lawrence",
 "",
-"Limited Participation in Practice"
+"Full Participation in Practice"
 ],
 [
 "DAL",
@@ -1174,12 +1267,6 @@
 ],
 [
 "DEN",
-"Caleb Lohner",
-"",
-"Full Participation in Practice"
-],
-[
-"DEN",
 "Courtland Sutton",
 "",
 "Full Participation in Practice"
@@ -1199,8 +1286,14 @@
 [
 "DEN",
 "RJ Harvey",
-"",
+"Questionable",
 "Full Participation in Practice"
+],
+[
+"DEN",
+"RJ Harvey",
+"Questionable (ESPN)",
+""
 ],
 [
 "DEN",
@@ -1217,7 +1310,7 @@
 [
 "DET",
 "Brian Branch",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1235,7 +1328,7 @@
 [
 "DET",
 "DJ Wonnum",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1247,7 +1340,7 @@
 [
 "DET",
 "Derrick Moore",
-"",
+"Questionable",
 "Did Not Participate In Practice"
 ],
 [
@@ -1258,38 +1351,14 @@
 ],
 [
 "DET",
-"Ennis Rakestraw Jr.",
-"",
-"Did Not Participate In Practice"
-],
-[
-"DET",
-"Ennis Rakestraw Jr.",
-"Questionable (ESPN)",
-""
-],
-[
-"DET",
 "Isiah Pacheco",
-"",
+"Questionable",
 "Full Participation in Practice"
 ],
 [
 "DET",
-"Malcolm Rodriguez",
-"",
-"Did Not Participate In Practice"
-],
-[
-"DET",
-"Malcolm Rodriguez",
-"Questionable (ESPN)",
-""
-],
-[
-"DET",
 "Tate Ratledge",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1302,18 +1371,12 @@
 "GB",
 "Chris McClellan",
 "",
-"Limited Participation in Practice"
-],
-[
-"GB",
-"Chris McClellan",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "GB",
 "Christian Watson",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1325,8 +1388,8 @@
 [
 "GB",
 "Javon Bullard",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "GB",
@@ -1337,13 +1400,13 @@
 [
 "GB",
 "Jonathan Ford",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
 "GB",
 "Jonnu Smith",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1355,7 +1418,7 @@
 [
 "GB",
 "Josh Jacobs",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1367,7 +1430,7 @@
 [
 "GB",
 "Keisean Nixon",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1379,7 +1442,7 @@
 [
 "GB",
 "Kevin Zeitler",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1391,8 +1454,8 @@
 [
 "GB",
 "Lukas Van Ness",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "GB",
@@ -1403,7 +1466,7 @@
 [
 "GB",
 "Matthew Golden",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1417,18 +1480,12 @@
 "Micah Parsons",
 "",
 "Limited Participation in Practice"
-],
-[
-"GB",
-"Micah Parsons",
-"Questionable (ESPN)",
-""
 ],
 [
 "GB",
 "Zaire Franklin",
-"",
-"Limited Participation in Practice"
+"Questionable",
+"Full Participation in Practice"
 ],
 [
 "GB",
@@ -1446,13 +1503,7 @@
 "HOU",
 "Brevin Jordan",
 "",
-"Limited Participation in Practice"
-],
-[
-"HOU",
-"Brevin Jordan",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "HOU",
@@ -1462,21 +1513,9 @@
 ],
 [
 "HOU",
-"Danielle Hunter",
-"",
-"Did Not Participate In Practice"
-],
-[
-"HOU",
 "David Montgomery",
 "",
-"Limited Participation in Practice"
-],
-[
-"HOU",
-"David Montgomery",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "HOU",
@@ -1486,45 +1525,9 @@
 ],
 [
 "HOU",
-"Jacob Hummel",
-"",
-"Did Not Participate In Practice"
-],
-[
-"HOU",
-"Jake Hansen",
-"",
-"Did Not Participate In Practice"
-],
-[
-"HOU",
-"Jake Hansen",
-"Questionable (ESPN)",
-""
-],
-[
-"HOU",
-"Jake Hummel",
-"Questionable (ESPN)",
-""
-],
-[
-"HOU",
 "Kamari Lassiter",
 "",
 "Full Participation in Practice"
-],
-[
-"HOU",
-"Kayshon Boutte",
-"",
-"Did Not Participate In Practice"
-],
-[
-"HOU",
-"Kayshon Boutte",
-"Questionable (ESPN)",
-""
 ],
 [
 "HOU",
@@ -1535,8 +1538,8 @@
 [
 "HOU",
 "Marvin Harrison Jr.",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Full Participation in Practice"
 ],
 [
 "HOU",
@@ -1546,13 +1549,13 @@
 ],
 [
 "HOU",
-"Nikko Remigio",
-"",
-"Did Not Participate In Practice"
+"Tank Dell",
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "HOU",
-"Nikko Remigio",
+"Tank Dell",
 "Questionable (ESPN)",
 ""
 ],
@@ -1560,7 +1563,7 @@
 "HOU",
 "Wade Woodaz",
 "",
-"Limited Participation in Practice"
+"Full Participation in Practice"
 ],
 [
 "HOU",
@@ -1570,33 +1573,15 @@
 ],
 [
 "JAX",
-"Bhayshul Tuten",
-"",
-"Did Not Participate In Practice"
-],
-[
-"JAX",
-"Bhayshul Tuten",
-"Questionable (ESPN)",
-""
-],
-[
-"JAX",
-"Brenton Strange",
-"",
-"Did Not Participate In Practice"
-],
-[
-"JAX",
-"Brenton Strange",
-"Questionable (ESPN)",
-""
+"Caleb Ransaw",
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "JAX",
 "Caleb Ransaw",
-"",
-"Limited Participation in Practice"
+"Questionable (ESPN)",
+""
 ],
 [
 "JAX",
@@ -1608,79 +1593,37 @@
 "JAX",
 "Jakobi Meyers",
 "",
-"Limited Participation in Practice"
-],
-[
-"JAX",
-"Jakobi Meyers",
-"Questionable (ESPN)",
-""
-],
-[
-"JAX",
-"Jarrian Jones",
-"",
-"Did Not Participate In Practice"
+"Full Participation in Practice"
 ],
 [
 "JAX",
 "Kaevon Merriweather",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
 "JAX",
 "Kaevon Merriweather",
-"Questionable (ESPN)",
-""
-],
-[
-"JAX",
-"Parker Washington",
-"",
-"Did Not Participate In Practice"
-],
-[
-"JAX",
-"Parker Washington",
 "Questionable (ESPN)",
 ""
 ],
 [
 "JAX",
 "Patrick Mekari",
-"",
+"Questionable",
 "Full Participation in Practice"
+],
+[
+"JAX",
+"Patrick Mekari",
+"Questionable (ESPN)",
+""
 ],
 [
 "JAX",
 "Quintin Morris",
 "",
 "Limited Participation in Practice"
-],
-[
-"JAX",
-"Quintin Morris",
-"Questionable (ESPN)",
-""
-],
-[
-"JAX",
-"Walker Little",
-"",
-"Did Not Participate In Practice"
-],
-[
-"JAX",
-"Wyatt Milum",
-"",
-"Did Not Participate In Practice"
-],
-[
-"JAX",
-"Wyatt Milum",
-"Questionable (ESPN)",
-""
 ],
 [
 "KC",
@@ -1818,31 +1761,13 @@
 "LAC",
 "Akheem Mesidor",
 "",
-"Limited Participation in Practice"
-],
-[
-"LAC",
-"Akheem Mesidor",
-"Questionable (ESPN)",
-""
-],
-[
-"LAC",
-"Brenen Thompson",
-"",
-"Limited Participation in Practice"
-],
-[
-"LAC",
-"Brenen Thompson",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "LAC",
 "Bud Dupree",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "LAC",
@@ -1852,56 +1777,26 @@
 ],
 [
 "LAC",
-"Daiyan Henley",
-"",
-"Did Not Participate In Practice"
-],
-[
-"LAC",
-"Daiyan Henley",
-"Questionable (ESPN)",
-""
-],
-[
-"LAC",
 "Dalvin Tomlinson",
 "",
-"Limited Participation in Practice"
-],
-[
-"LAC",
-"Dalvin Tomlinson",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "LAC",
 "David Njoku",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
 "LAC",
 "David Njoku",
-"Questionable (ESPN)",
-""
-],
-[
-"LAC",
-"Derius Davis",
-"",
-"Did Not Participate In Practice"
-],
-[
-"LAC",
-"Derius Davis",
 "Questionable (ESPN)",
 ""
 ],
 [
 "LAC",
 "Justin Herbert",
-"",
+"Questionable",
 "Full Participation in Practice"
 ],
 [
@@ -1914,13 +1809,7 @@
 "LAC",
 "Keaton Mitchell",
 "",
-"Limited Participation in Practice"
-],
-[
-"LAC",
-"Keaton Mitchell",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "LAC",
@@ -1930,20 +1819,8 @@
 ],
 [
 "LAC",
-"Kimani Vidal",
-"",
-"Did Not Participate In Practice"
-],
-[
-"LAC",
-"Logan Taylor",
-"",
-"Did Not Participate In Practice"
-],
-[
-"LAC",
 "Tarheeb Still",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1955,8 +1832,8 @@
 [
 "LAC",
 "Travis Burke",
-"",
-"Limited Participation in Practice"
+"Questionable",
+"Did Not Participate In Practice"
 ],
 [
 "LAC",
@@ -1967,7 +1844,7 @@
 [
 "LAC",
 "Tre Harris",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1985,7 +1862,7 @@
 [
 "MIA",
 "Aaron Brewer",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -1996,111 +1873,39 @@
 ],
 [
 "MIA",
-"Austin Jackson",
-"",
-"Did Not Participate In Practice"
-],
-[
-"MIA",
-"Austin Jackson",
-"Questionable (ESPN)",
-""
-],
-[
-"MIA",
-"Bradley Pinion",
-"",
-"Did Not Participate In Practice"
-],
-[
-"MIA",
-"Bradley Pinion",
-"Questionable (ESPN)",
-""
-],
-[
-"MIA",
 "Chris Johnson",
 "",
-"Limited Participation in Practice"
-],
-[
-"MIA",
-"Chris Johnson",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "MIA",
 "Dante Trader Jr.",
 "",
-"Limited Participation in Practice"
-],
-[
-"MIA",
-"Dante Trader Jr.",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "MIA",
 "Greg Dulcich",
 "",
-"Limited Participation in Practice"
-],
-[
-"MIA",
-"Greg Dulcich",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "MIA",
 "Jacob Rodriguez",
 "",
-"Limited Participation in Practice"
-],
-[
-"MIA",
-"Jacob Rodriguez",
-"Questionable (ESPN)",
-""
-],
-[
-"MIA",
-"Jared Wayne",
-"",
-"Did Not Participate In Practice"
-],
-[
-"MIA",
-"Jared Wayne",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "MIA",
 "Jason Marshall Jr.",
 "",
-"Limited Participation in Practice"
-],
-[
-"MIA",
-"Jason Marshall Jr.",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "MIA",
 "Jaylin Simpson",
 "",
-"Limited Participation in Practice"
-],
-[
-"MIA",
-"Jaylin Simpson",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "MIA",
@@ -2111,7 +1916,7 @@
 [
 "MIA",
 "Julius Brents",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -2123,7 +1928,7 @@
 [
 "MIA",
 "Willie Gay Jr.",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -2135,24 +1940,12 @@
 [
 "MIA",
 "Zayne Anderson",
-"",
-"Limited Participation in Practice"
+"Questionable",
+"Full Participation in Practice"
 ],
 [
 "MIA",
 "Zayne Anderson",
-"Questionable (ESPN)",
-""
-],
-[
-"MIN",
-"Blake Cashman",
-"",
-"Did Not Participate In Practice"
-],
-[
-"MIN",
-"Blake Cashman",
 "Questionable (ESPN)",
 ""
 ],
@@ -2165,8 +1958,8 @@
 [
 "MIN",
 "Christian Darrisaw",
-"",
-"Limited Participation in Practice"
+"Questionable",
+"Did Not Participate In Practice"
 ],
 [
 "MIN",
@@ -2176,15 +1969,9 @@
 ],
 [
 "MIN",
-"Isaiah Rodgers",
+"Harrison Smith",
 "",
-"Did Not Participate In Practice"
-],
-[
-"MIN",
-"Isaiah Rodgers",
-"Questionable (ESPN)",
-""
+"Limited Participation in Practice"
 ],
 [
 "MIN",
@@ -2195,7 +1982,7 @@
 [
 "MIN",
 "Jordan Addison",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -2219,8 +2006,8 @@
 [
 "MIN",
 "Myles Price",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "MIN",
@@ -2231,7 +2018,7 @@
 [
 "NE",
 "Alijah Vera-Tucker",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -2242,50 +2029,32 @@
 ],
 [
 "NE",
-"Carlton Davis III",
-"",
+"Charles Woods",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
 "NE",
-"Carlton Davis III",
-"Questionable (ESPN)",
-""
-],
-[
-"NE",
-"Christian Barmore",
-"",
-"Did Not Participate In Practice"
-],
-[
-"NE",
-"Christian Barmore",
+"Charles Woods",
 "Questionable (ESPN)",
 ""
 ],
 [
 "NE",
 "Christian Elliss",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "NE",
 "Christian Elliss",
 "Questionable (ESPN)",
 ""
-],
-[
-"NE",
-"Drake Maye",
-"",
-"Did Not Participate In Practice"
 ],
 [
 "NE",
 "Jared Wilson",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -2298,48 +2067,36 @@
 "NE",
 "Mack Hollins",
 "",
-"Limited Participation in Practice"
-],
-[
-"NE",
-"Mack Hollins",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "NE",
 "Morgan Moses",
 "",
-"Limited Participation in Practice"
-],
-[
-"NE",
-"Morgan Moses",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "NE",
 "Reggie Gilliam",
 "",
 "Limited Participation in Practice"
-],
-[
-"NE",
-"Reggie Gilliam",
-"Questionable (ESPN)",
-""
 ],
 [
 "NE",
 "Romeo Doubs",
-"",
-"Limited Participation in Practice"
+"Questionable",
+"Full Participation in Practice"
+],
+[
+"NE",
+"Romeo Doubs",
+"Questionable (ESPN)",
+""
 ],
 [
 "NE",
 "Will Campbell",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -2352,42 +2109,24 @@
 "NO",
 "Asim Richards",
 "",
-"Limited Participation in Practice"
-],
-[
-"NO",
-"Asim Richards",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "NO",
 "David Edwards",
 "",
-"Limited Participation in Practice"
-],
-[
-"NO",
-"David Edwards",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "NO",
 "Juwan Johnson",
 "",
-"Limited Participation in Practice"
-],
-[
-"NO",
-"Juwan Johnson",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "NO",
 "Martin Emerson",
-"",
+"Questionable",
 "Did Not Participate In Practice"
 ],
 [
@@ -2400,18 +2139,12 @@
 "NO",
 "Noah Fant",
 "",
-"Limited Participation in Practice"
-],
-[
-"NO",
-"Noah Fant",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "NO",
 "Quincy Riley",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -2424,30 +2157,18 @@
 "NO",
 "Taliese Fuaga",
 "",
-"Limited Participation in Practice"
-],
-[
-"NO",
-"Taliese Fuaga",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "NO",
 "Travis Etienne",
 "",
-"Did Not Participate In Practice"
-],
-[
-"NO",
-"Tyler Shough",
-"",
-"Did Not Participate In Practice"
+"Full Participation in Practice"
 ],
 [
 "NYG",
 "Abdul Carter",
-"",
+"Questionable",
 "Did Not Participate In Practice"
 ],
 [
@@ -2470,18 +2191,6 @@
 ],
 [
 "NYG",
-"Cam Skattebo",
-"",
-"Did Not Participate In Practice"
-],
-[
-"NYG",
-"Cam Skattebo",
-"Questionable (ESPN)",
-""
-],
-[
-"NYG",
 "DJ Reader",
 "",
 "Full Participation in Practice"
@@ -2489,7 +2198,7 @@
 [
 "NYG",
 "Deonte Banks",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -2508,18 +2217,12 @@
 "NYG",
 "Elijah Campbell",
 "",
-"Limited Participation in Practice"
-],
-[
-"NYG",
-"Elijah Campbell",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "NYG",
 "Francis Mauigoa",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -2532,13 +2235,7 @@
 "NYG",
 "Jameis Winston",
 "",
-"Limited Participation in Practice"
-],
-[
-"NYG",
-"Jameis Winston",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "NYG",
@@ -2550,24 +2247,18 @@
 "NYG",
 "Jordan Stout",
 "",
-"Did Not Participate In Practice"
-],
-[
-"NYG",
-"Jordan Stout",
-"Questionable (ESPN)",
-""
+"Limited Participation in Practice"
 ],
 [
 "NYG",
 "Korie Black",
-"",
+"Questionable",
 "Full Participation in Practice"
 ],
 [
 "NYG",
 "Malik Nabers",
-"",
+"Questionable",
 "Did Not Participate In Practice"
 ],
 [
@@ -2584,27 +2275,9 @@
 ],
 [
 "NYG",
-"Tavierre Thomas",
-"",
-"Did Not Participate In Practice"
-],
-[
-"NYG",
-"Tavierre Thomas",
-"Questionable (ESPN)",
-""
-],
-[
-"NYG",
 "Theo Johnson",
 "",
 "Full Participation in Practice"
-],
-[
-"NYG",
-"Tyrone Tracy Jr.",
-"",
-"Limited Participation in Practice"
 ],
 [
 "NYG",
@@ -2616,13 +2289,7 @@
 "PHI",
 "Arnold Ebiketie",
 "",
-"Limited Participation in Practice"
-],
-[
-"PHI",
-"Arnold Ebiketie",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "PHI",
@@ -2634,24 +2301,12 @@
 "PHI",
 "Cooper DeJean",
 "",
-"Limited Participation in Practice"
-],
-[
-"PHI",
-"Cooper DeJean",
-"Questionable (ESPN)",
-""
-],
-[
-"PHI",
-"Dallas Goedert",
-"",
-"Did Not Participate In Practice"
+"Full Participation in Practice"
 ],
 [
 "PHI",
 "DeVonta Smith",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -2664,13 +2319,7 @@
 "PHI",
 "Drew Kendall",
 "",
-"Limited Participation in Practice"
-],
-[
-"PHI",
-"Drew Kendall",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "PHI",
@@ -2688,43 +2337,13 @@
 "PHI",
 "Jonathan Greenard",
 "",
+"Did Not Participate In Practice"
+],
+[
+"PHI",
+"Markel Bell",
+"",
 "Full Participation in Practice"
-],
-[
-"PHI",
-"Jonathan Jones",
-"",
-"Did Not Participate In Practice"
-],
-[
-"PHI",
-"Jonathan Jones",
-"Questionable (ESPN)",
-""
-],
-[
-"PHI",
-"Marcus Epps",
-"",
-"Did Not Participate In Practice"
-],
-[
-"PHI",
-"Marcus Epps",
-"Questionable (ESPN)",
-""
-],
-[
-"PHI",
-"Markel Bell",
-"",
-"Did Not Participate In Practice"
-],
-[
-"PHI",
-"Markel Bell",
-"Questionable (ESPN)",
-""
 ],
 [
 "PHI",
@@ -2742,31 +2361,13 @@
 "PHI",
 "Saquon Barkley",
 "",
-"Limited Participation in Practice"
-],
-[
-"PHI",
-"Saquon Barkley",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "PHI",
 "Smael Mondon Jr.",
 "",
-"Limited Participation in Practice"
-],
-[
-"PHI",
-"Smael Mondon Jr.",
-"Questionable (ESPN)",
-""
-],
-[
-"PHI",
-"Tank Bigsby",
-"",
-"Limited Participation in Practice"
+"Full Participation in Practice"
 ],
 [
 "PHI",
@@ -2778,13 +2379,7 @@
 "PHI",
 "Will Shipley",
 "",
-"Limited Participation in Practice"
-],
-[
-"PHI",
-"Will Shipley",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "PIT",
@@ -2794,27 +2389,9 @@
 ],
 [
 "PIT",
-"Brandin Echols",
-"",
-"Did Not Participate In Practice"
-],
-[
-"PIT",
-"Brandin Echols",
-"Questionable (ESPN)",
-""
-],
-[
-"PIT",
 "DK Metcalf",
 "",
-"Limited Participation in Practice"
-],
-[
-"PIT",
-"DK Metcalf",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "PIT",
@@ -2831,14 +2408,14 @@
 [
 "PIT",
 "Gennings Dunker",
-"",
+"Questionable",
 "Full Participation in Practice"
 ],
 [
 "PIT",
-"Jack Sawyer",
-"",
-"Did Not Participate In Practice"
+"Gennings Dunker",
+"Questionable (ESPN)",
+""
 ],
 [
 "PIT",
@@ -2850,13 +2427,13 @@
 "PIT",
 "Jaylen Warren",
 "",
-"Did Not Participate In Practice"
+"Full Participation in Practice"
 ],
 [
 "PIT",
 "Michael Pittman",
-"",
-"Limited Participation in Practice"
+"Questionable",
+"Full Participation in Practice"
 ],
 [
 "PIT",
@@ -2867,8 +2444,8 @@
 [
 "PIT",
 "Pat Freiermuth",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Full Participation in Practice"
 ],
 [
 "PIT",
@@ -2879,6 +2456,12 @@
 [
 "PIT",
 "T.J. Watt",
+"",
+"Full Participation in Practice"
+],
+[
+"SEA",
+"Abraham Lucas",
 "",
 "Did Not Participate In Practice"
 ],
@@ -2891,8 +2474,20 @@
 [
 "SEA",
 "Anthony Bradford",
+"",
+"Did Not Participate In Practice"
+],
+[
+"SEA",
+"Anthony Bradford",
 "Questionable (ESPN)",
 ""
+],
+[
+"SEA",
+"Cooper Kupp",
+"",
+"Did Not Participate In Practice"
 ],
 [
 "SEA",
@@ -2903,8 +2498,32 @@
 [
 "SEA",
 "DeMarcus Lawrence",
+"",
+"Limited Participation in Practice"
+],
+[
+"SEA",
+"DeMarcus Lawrence",
 "Questionable (ESPN)",
 ""
+],
+[
+"SEA",
+"Derick Hall",
+"",
+"Full Participation in Practice"
+],
+[
+"SEA",
+"Drake Thomas",
+"",
+"Full Participation in Practice"
+],
+[
+"SEA",
+"Ernest Jones",
+"",
+"Limited Participation in Practice"
 ],
 [
 "SEA",
@@ -2915,14 +2534,32 @@
 [
 "SEA",
 "Jadarian Price",
-"Questionable (ESPN)",
-""
+"",
+"Did Not Participate In Practice"
+],
+[
+"SEA",
+"Jarran Reed",
+"",
+"Did Not Participate In Practice"
 ],
 [
 "SEA",
 "Jarran Reed",
 "Questionable (ESPN)",
 ""
+],
+[
+"SEA",
+"Jaxon Smith-Njigba",
+"",
+"Full Participation in Practice"
+],
+[
+"SEA",
+"Leonard Williams",
+"",
+"Limited Participation in Practice"
 ],
 [
 "SEA",
@@ -2933,14 +2570,26 @@
 [
 "SEA",
 "Quenton Nelson",
-"Questionable (ESPN)",
-""
+"",
+"Full Participation in Practice"
 ],
 [
 "SEA",
 "Rylie Mills",
-"Questionable (ESPN)",
-""
+"",
+"Full Participation in Practice"
+],
+[
+"SEA",
+"Ty Okada",
+"",
+"Full Participation in Practice"
+],
+[
+"SEA",
+"Uchenna Nwosu",
+"",
+"Limited Participation in Practice"
 ],
 [
 "SEA",
@@ -2949,10 +2598,16 @@
 ""
 ],
 [
+"SEA",
+"Zach Charbonnet",
+"",
+"Full Participation in Practice"
+],
+[
 "SF",
 "Brock Purdy",
 "",
-"Limited Participation in Practice"
+"Full Participation in Practice"
 ],
 [
 "SF",
@@ -2964,96 +2619,66 @@
 "SF",
 "C.J. West",
 "",
-"Limited Participation in Practice"
-],
-[
-"SF",
-"C.J. West",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "SF",
 "Christian McCaffrey",
 "",
-"Did Not Participate In Practice"
+"Full Participation in Practice"
 ],
 [
 "SF",
 "DeForest Buckner",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "SF",
 "DeForest Buckner",
-"Questionable (ESPN)",
-""
-],
-[
-"SF",
-"Deebo Samuel Sr.",
-"",
-"Did Not Participate In Practice"
-],
-[
-"SF",
-"Deebo Samuel Sr.",
 "Questionable (ESPN)",
 ""
 ],
 [
 "SF",
 "Dominick Puni",
-"",
+"Questionable",
 "Did Not Participate In Practice"
+],
+[
+"SF",
+"Dominick Puni",
+"Questionable (ESPN)",
+""
 ],
 [
 "SF",
 "Dre Greenlaw",
 "",
-"Limited Participation in Practice"
-],
-[
-"SF",
-"Dre Greenlaw",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "SF",
 "Ji'Ayir Brown",
 "",
-"Did Not Participate In Practice"
-],
-[
-"SF",
-"Ji'Ayir Brown",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "SF",
 "Jordan Watkins",
 "",
-"Limited Participation in Practice"
-],
-[
-"SF",
-"Jordan Watkins",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "SF",
 "Keenan Allen",
 "",
-"Did Not Participate In Practice"
+"Full Participation in Practice"
 ],
 [
 "SF",
 "Mac Jones",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -3065,8 +2690,8 @@
 [
 "SF",
 "Mike Evans",
-"",
-"Did Not Participate In Practice"
+"Questionable",
+"Limited Participation in Practice"
 ],
 [
 "SF",
@@ -3078,55 +2703,25 @@
 "SF",
 "Renardo Green",
 "",
-"Limited Participation in Practice"
-],
-[
-"SF",
-"Renardo Green",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "SF",
 "Siran Neal",
 "",
-"Did Not Participate In Practice"
-],
-[
-"SF",
-"Siran Neal",
-"Questionable (ESPN)",
-""
+"Limited Participation in Practice"
 ],
 [
 "SF",
 "Trent Williams",
 "",
-"Did Not Participate In Practice"
+"Full Participation in Practice"
 ],
 [
 "SF",
 "Upton Stout",
 "",
 "Limited Participation in Practice"
-],
-[
-"SF",
-"Upton Stout",
-"Questionable (ESPN)",
-""
-],
-[
-"TB",
-"Antoine Winfield Jr.",
-"",
-"Did Not Participate In Practice"
-],
-[
-"TB",
-"Antoine Winfield Jr.",
-"Questionable (ESPN)",
-""
 ],
 [
 "TB",
@@ -3149,14 +2744,14 @@
 [
 "TB",
 "Jalen McMillan",
-"",
+"Questionable",
 "Full Participation in Practice"
 ],
 [
 "TB",
-"Josh Hayes",
-"",
-"Full Participation in Practice"
+"Jalen McMillan",
+"Questionable (ESPN)",
+""
 ],
 [
 "TB",
@@ -3185,42 +2780,24 @@
 [
 "TEN",
 "Alontae Taylor",
-"",
+"Questionable",
+"Full Participation in Practice"
+],
+[
+"TEN",
+"Alontae Taylor",
+"Questionable (ESPN)",
+""
+],
+[
+"TEN",
+"Carnell Tate",
+"Questionable",
 "Full Participation in Practice"
 ],
 [
 "TEN",
 "Carnell Tate",
-"",
-"Limited Participation in Practice"
-],
-[
-"TEN",
-"Carnell Tate",
-"Questionable (ESPN)",
-""
-],
-[
-"TEN",
-"Chandler Zavala",
-"",
-"Did Not Participate In Practice"
-],
-[
-"TEN",
-"Chandler Zavala",
-"Questionable (ESPN)",
-""
-],
-[
-"TEN",
-"Chimere Dike",
-"",
-"Did Not Participate In Practice"
-],
-[
-"TEN",
-"Chimere Dike",
 "Questionable (ESPN)",
 ""
 ],
@@ -3232,32 +2809,14 @@
 ],
 [
 "TEN",
-"Dan Moore Jr.",
-"",
-"Did Not Participate In Practice"
-],
-[
-"TEN",
-"Dan Moore Jr.",
-"Questionable (ESPN)",
-""
-],
-[
-"TEN",
 "Fernando Carmona",
-"",
+"Questionable",
 "Full Participation in Practice"
 ],
 [
 "TEN",
-"Jackson Slater",
-"",
-"Limited Participation in Practice"
-],
-[
-"TEN",
 "John Franklin-Myers",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -3269,7 +2828,7 @@
 [
 "TEN",
 "Terrell Burgess",
-"",
+"Questionable",
 "Limited Participation in Practice"
 ],
 [
@@ -3282,31 +2841,7 @@
 "TEN",
 "Tony Pollard",
 "",
-"Did Not Participate In Practice"
-],
-[
-"WAS",
-"Ale Kaho",
-"",
-"Did Not Participate In Practice"
-],
-[
-"WAS",
-"Ale Kaho",
-"Questionable (ESPN)",
-""
-],
-[
-"WAS",
-"Amik Robertson",
-"",
-"Did Not Participate In Practice"
-],
-[
-"WAS",
-"Amik Robertson",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "WAS",
@@ -3316,21 +2851,9 @@
 ],
 [
 "WAS",
-"Antonio Williams",
-"",
-"Did Not Participate In Practice"
-],
-[
-"WAS",
 "Austin Ekeler",
 "",
-"Did Not Participate In Practice"
-],
-[
-"WAS",
-"Austin Ekeler",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ],
 [
 "WAS",
@@ -3346,8 +2869,14 @@
 ],
 [
 "WAS",
-"Dyami Brown",
+"Deatrich Wise",
 "",
+"Limited Participation in Practice"
+],
+[
+"WAS",
+"Dyami Brown",
+"Questionable",
 "Full Participation in Practice"
 ],
 [
@@ -3371,24 +2900,12 @@
 [
 "WAS",
 "Lucas Patrick",
-"",
-"Limited Participation in Practice"
+"Questionable",
+"Full Participation in Practice"
 ],
 [
 "WAS",
 "Lucas Patrick",
-"Questionable (ESPN)",
-""
-],
-[
-"WAS",
-"Luke McCaffrey",
-"",
-"Did Not Participate In Practice"
-],
-[
-"WAS",
-"Luke McCaffrey",
 "Questionable (ESPN)",
 ""
 ],
@@ -3420,18 +2937,12 @@
 "WAS",
 "Treylon Burks",
 "",
-"Limited Participation in Practice"
-],
-[
-"WAS",
-"Treylon Burks",
-"Questionable (ESPN)",
-""
+"Full Participation in Practice"
 ]
 ],
 "weather": {
 "2026_13_JAX_CHI": {
-"wind": 13.8,
+"wind": 12.7,
 "cold": false,
 "rain": true,
 "src": "mos",
@@ -3439,7 +2950,7 @@
 "rain_src": "mos"
 },
 "2026_13_CIN_CLE": {
-"wind": 16.3,
+"wind": 22.4,
 "cold": false,
 "rain": true,
 "src": "mos",
@@ -3447,7 +2958,7 @@
 "rain_src": "mos"
 },
 "2026_13_SF_NYG": {
-"wind": 10.3,
+"wind": 10.2,
 "cold": false,
 "rain": false,
 "src": "mos",
@@ -3455,7 +2966,7 @@
 "rain_src": "mos"
 },
 "2026_13_LAC_TB": {
-"wind": 6.5,
+"wind": 7.5,
 "cold": false,
 "rain": false,
 "src": "mos",
@@ -3463,7 +2974,7 @@
 "rain_src": "mos"
 },
 "2026_13_WAS_TEN": {
-"wind": 13.4,
+"wind": 15.5,
 "cold": false,
 "rain": true,
 "src": "mos",
@@ -3471,7 +2982,7 @@
 "rain_src": "mos"
 },
 "2026_13_MIA_DEN": {
-"wind": 11.3,
+"wind": 4.5,
 "cold": true,
 "rain": false,
 "src": "mos",
@@ -3479,7 +2990,7 @@
 "rain_src": "mos"
 },
 "2026_13_BUF_NE": {
-"wind": 4.4,
+"wind": 4.5,
 "cold": false,
 "rain": false,
 "src": "mos",
@@ -3487,21 +2998,21 @@
 "rain_src": "mos"
 },
 "2026_13_HOU_PIT": {
-"wind": 11.0,
+"wind": 12.3,
 "cold": false,
 "rain": true,
 "src": "mos",
-"temp_src": "open-meteo",
-"rain_src": "open-meteo"
+"temp_src": "mos",
+"rain_src": "mos"
 },
 "2026_13_DAL_SEA": {
-"wind": 4.5,
+"wind": 8.6,
 "cold": false,
-"rain": false,
-"src": "open-meteo",
-"temp_src": "open-meteo",
-"rain_src": "open-meteo"
+"rain": true,
+"src": "mos",
+"temp_src": "mos",
+"rain_src": "mos"
 }
 },
-"written_at": "2026-12-04 09:52 UTC"
+"written_at": "2026-12-05 21:59 UTC"
 }
