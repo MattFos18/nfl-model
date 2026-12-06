@@ -1,4 +1,4 @@
-# Legitimacy tests, 2026-12-05
+# Legitimacy tests, 2026-12-06
 
 1791 regular-season games 2019 to 2025, weeks 1 to 17, walk-forward predictions.
 

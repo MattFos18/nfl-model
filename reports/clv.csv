@@ -46,11 +46,11 @@ shadowunder,2026,12,2026_12_KC_BUF,Under 47.5,-110,2026-11-24 20:29 UTC,2026-11-
 shadowunder,2026,12,2026_12_NO_CIN,Under 48.5,-110,2026-11-28 21:29 UTC,2026-11-24 20:29 UTC,first flag,,2026-11-29 13:00,total,under,50.5,48.5,2026-11-28 21:31 UTC,2.0,True,,,,closed
 shadowunder,2026,12,2026_12_TEN_JAX,Under 48.5,-110,2026-11-28 21:29 UTC,2026-11-27 01:37 UTC,first flag,,2026-11-29 13:00,total,under,49.5,48.5,2026-11-28 21:31 UTC,1.0,True,,,,closed
 shadowunder,2026,12,2026_12_SEA_SF,Under 41.5,-110,2026-11-28 21:29 UTC,2026-11-28 21:29 UTC,first flag,,2026-11-29 16:25,total,under,41.5,40.5,2026-11-29 21:11 UTC,1.0,True,,,,closed
-shadowunder,2026,13,2026_13_DET_ATL,Under 53.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,54.5,,,,,,,,pending
-shadowunder,2026,13,2026_13_JAX_CHI,Under 43.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,44.5,,,,,,,,pending
-shadowunder,2026,13,2026_13_CIN_CLE,Under 40.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,42.5,,,,,,,,pending
-shadowunder,2026,13,2026_13_WAS_TEN,Under 42.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,43.5,,,,,,,,pending
-shadowunder,2026,13,2026_13_DAL_SEA,Under 51.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-07 20:15,total,under,51.5,,,,,,,,pending
+shadowunder,2026,13,2026_13_DET_ATL,Under 53.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,54.5,53.5,2026-12-05 21:44 UTC,1.0,True,,,,closed
+shadowunder,2026,13,2026_13_JAX_CHI,Under 43.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,44.5,43.5,2026-12-05 21:44 UTC,1.0,True,,,,closed
+shadowunder,2026,13,2026_13_CIN_CLE,Under 40.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,42.5,40.5,2026-12-05 21:44 UTC,2.0,True,,,,closed
+shadowunder,2026,13,2026_13_WAS_TEN,Under 42.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,43.5,42.5,2026-12-05 21:44 UTC,1.0,True,,,,closed
+shadowunder,2026,13,2026_13_DAL_SEA,Under 51.5,-110,2026-12-06 21:03 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-07 20:15,total,under,51.5,,,,,,,,pending
 windunder,2026,4,2026_04_PIT_CLE,Under 38.5,-110,2026-10-01 23:22 UTC,2026-10-01 23:22 UTC,tracker row,,2026-10-01 20:15,total,under,38.5,38.5,2026-10-02 00:12 UTC,0.0,False,0.5108342361863489,0.5108342361863489,0.0,closed
 windunder,2026,4,2026_04_NE_BUF,Under 49.5,-110,2026-10-04 16:01 UTC,2026-10-03 23:00 UTC,first flag,,2026-10-04 13:00,total,under,49.5,49.5,2026-10-04 16:56 UTC,0.0,False,0.4956702459300312,0.5043297540699688,0.008659508139937655,closed
 windunder,2026,5,2026_05_CHI_GB,Under 47.5,-110,2026-10-11 16:07 UTC,2026-10-09 10:49 UTC,first flag,,2026-10-11 13:00,total,under,45.5,47.5,2026-10-11 16:13 UTC,-2.0,False,,,,closed
@@ -78,8 +78,9 @@ windunder,2026,12,2026_12_NO_CIN,Under 48.5,-110,2026-11-28 21:29 UTC,2026-11-28
 windunder,2026,12,2026_12_NYJ_MIA,Under 39.5,-110,2026-11-28 21:29 UTC,2026-11-28 21:29 UTC,first flag,,2026-11-29 13:00,total,under,39.5,39.5,2026-11-28 21:31 UTC,0.0,False,0.4848162769511084,0.4848162769511084,0.0,closed
 windunder,2026,12,2026_12_SEA_SF,Under 41.5,-110,2026-11-28 21:29 UTC,2026-11-28 21:29 UTC,first flag,,2026-11-29 16:25,total,under,41.5,40.5,2026-11-29 21:11 UTC,1.0,True,,,,closed
 windunder,2026,12,2026_12_LV_CLE,Under 37.5,-110,2026-11-29 21:07 UTC,2026-11-28 21:29 UTC,first flag,,2026-11-29 20:20,total,under,38.5,37.5,2026-11-29 21:11 UTC,1.0,True,,,,closed
-windunder,2026,13,2026_13_JAX_CHI,Under 43.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,44.5,,,,,,,,pending
-windunder,2026,13,2026_13_CIN_CLE,Under 40.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,42.5,,,,,,,,pending
-windunder,2026,13,2026_13_SF_NYG,Under 46.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,46.5,,,,,,,,pending
-windunder,2026,13,2026_13_WAS_TEN,Under 42.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,43.5,,,,,,,,pending
-windunder,2026,13,2026_13_HOU_PIT,Under 36.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 20:20,total,under,37.5,,,,,,,,pending
+windunder,2026,13,2026_13_JAX_CHI,Under 43.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,44.5,43.5,2026-12-05 21:44 UTC,1.0,True,,,,closed
+windunder,2026,13,2026_13_CIN_CLE,Under 40.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,42.5,40.5,2026-12-05 21:44 UTC,2.0,True,,,,closed
+windunder,2026,13,2026_13_SF_NYG,Under 46.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,46.5,46.5,2026-12-05 21:44 UTC,0.0,False,0.5120034919249237,0.49454957704717883,-0.017453914877744836,closed
+windunder,2026,13,2026_13_WAS_TEN,Under 42.5,-110,2026-12-05 21:40 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 13:00,total,under,43.5,42.5,2026-12-05 21:44 UTC,1.0,True,,,,closed
+windunder,2026,13,2026_13_HOU_PIT,Under 36.5,-110,2026-12-06 21:03 UTC,2026-12-04 09:34 UTC,first flag,,2026-12-06 20:20,total,under,37.5,,,,,,,,pending
+windunder,2026,13,2026_13_DAL_SEA,Under 51.5,-110,2026-12-06 21:03 UTC,2026-12-06 21:03 UTC,first flag,,2026-12-07 20:15,total,under,51.5,,,,,,,,pending

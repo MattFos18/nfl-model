@@ -1,11 +1,4 @@
 {
- "data checks|games inside the forecast window without every live reading: 2026_11_CIN_WAS (no wind, temperature, rain), 2026_11_LV_DEN (no wind, temperature, rain)": {
-  "count": 1,
-  "first": "2026-11-22 20:08 UTC",
-  "last": "2026-11-22 20:08 UTC",
-  "message": "games inside the forecast window without every live reading: 2026_11_CIN_WAS (no wind, temperature, rain), 2026_11_LV_DEN (no wind, temperature, rain)",
-  "source": "data checks"
- },
  "data checks|games inside the forecast window without every live reading: 2026_12_CAR_TB (no wind, temperature, rain), 2026_12_LV_CLE (no wind, temperature, rain), 2026_12_NO_CIN (no wind, temperature, rain), 2026_12_NYJ_MIA (no wind, temperature, rain), 2026_12_SEA_SF (no wind, temperature, rain), 2026_12_TEN_JAX (no wind, temperature, rain)": {
   "count": 1,
   "first": "2026-11-28 21:31 UTC",
@@ -48,26 +41,19 @@
   "message": "games inside the forecast window without every live reading: 2026_13_BUF_NE (no wind, temperature, rain), 2026_13_CIN_CLE (no wind, temperature, rain), 2026_13_HOU_PIT (no wind, temperature, rain), 2026_13_JAX_CHI (no wind, temperature, rain), 2026_13_LAC_TB (no wind, temperature, rain), 2026_13_MIA_DEN (no wind, temperature, rain), 2026_13_SF_NYG (no wind, temperature, rain), 2026_13_WAS_TEN (no wind, temperature, rain)",
   "source": "data checks"
  },
+ "data checks|games inside the forecast window without every live reading: 2026_13_BUF_NE (no wind, temperature, rain), 2026_13_DAL_SEA (no wind, temperature, rain), 2026_13_HOU_PIT (no wind, temperature, rain)": {
+  "count": 1,
+  "first": "2026-12-06 21:06 UTC",
+  "last": "2026-12-06 21:06 UTC",
+  "message": "games inside the forecast window without every live reading: 2026_13_BUF_NE (no wind, temperature, rain), 2026_13_DAL_SEA (no wind, temperature, rain), 2026_13_HOU_PIT (no wind, temperature, rain)",
+  "source": "data checks"
+ },
  "data checks|played outdoor games since 2015 without every forecast reading: 0 partial, 1 missing": {
   "count": 1,
   "first": "2026-12-04 09:36 UTC",
   "last": "2026-12-04 09:36 UTC",
   "message": "played outdoor games since 2015 without every forecast reading: 0 partial, 1 missing",
   "source": "data checks"
- },
- "live weather|2026_11_MIN_SF: no GFS MOS reading for wind, temp, rain; priced on Open-Meteo": {
-  "count": 2,
-  "first": "2026-11-21 20:22 UTC",
-  "last": "2026-11-22 20:09 UTC",
-  "message": "2026_11_MIN_SF: no GFS MOS reading for wind, temp, rain; priced on Open-Meteo",
-  "source": "live weather"
- },
- "live weather|2026_11_PIT_PHI: no GFS MOS reading for wind, temp, rain; priced on Open-Meteo": {
-  "count": 1,
-  "first": "2026-11-22 20:09 UTC",
-  "last": "2026-11-22 20:09 UTC",
-  "message": "2026_11_PIT_PHI: no GFS MOS reading for wind, temp, rain; priced on Open-Meteo",
-  "source": "live weather"
  },
  "live weather|2026_12_CAR_TB: no GFS MOS reading for wind, temp, rain; priced on Open-Meteo": {
   "count": 1,
@@ -118,6 +104,20 @@
   "message": "2026_12_TEN_JAX: no GFS MOS reading for temp, rain; priced on Open-Meteo",
   "source": "live weather"
  },
+ "live weather|2026_13_BUF_NE: no GFS MOS reading for temp, rain; priced on Open-Meteo": {
+  "count": 1,
+  "first": "2026-12-06 21:12 UTC",
+  "last": "2026-12-06 21:12 UTC",
+  "message": "2026_13_BUF_NE: no GFS MOS reading for temp, rain; priced on Open-Meteo",
+  "source": "live weather"
+ },
+ "live weather|2026_13_DAL_SEA: no GFS MOS reading for temp, rain; priced on Open-Meteo": {
+  "count": 1,
+  "first": "2026-12-06 21:12 UTC",
+  "last": "2026-12-06 21:12 UTC",
+  "message": "2026_13_DAL_SEA: no GFS MOS reading for temp, rain; priced on Open-Meteo",
+  "source": "live weather"
+ },
  "live weather|2026_13_DAL_SEA: no GFS MOS reading for wind, temp, rain; priced on Open-Meteo": {
   "count": 1,
   "first": "2026-12-04 09:37 UTC",
@@ -126,9 +126,9 @@
   "source": "live weather"
  },
  "live weather|2026_13_HOU_PIT: no GFS MOS reading for temp, rain; priced on Open-Meteo": {
-  "count": 1,
+  "count": 2,
   "first": "2026-12-04 09:37 UTC",
-  "last": "2026-12-04 09:37 UTC",
+  "last": "2026-12-06 21:12 UTC",
   "message": "2026_13_HOU_PIT: no GFS MOS reading for temp, rain; priced on Open-Meteo",
   "source": "live weather"
  },
@@ -145,27 +145,6 @@
   "last": "2026-12-04 09:55 UTC",
   "message": "the stored tables still reproduce pred_v3's totals (2026 Week 12): 1 of 16: recomputed model_total / p_over_emp differ from pred_v3 (largest total gap 1.22)",
   "source": "standing checks"
- },
- "wind_live|2026_11_CIN_WAS: reading from GFS run 2026-11-21T12Z (logged 2026-11-21T20-22-05Z) is more than 6 hours behind the newest run (2026-11-22T12Z); not used": {
-  "count": 1,
-  "first": "2026-11-22 20:08 UTC",
-  "last": "2026-11-22 20:08 UTC",
-  "message": "2026_11_CIN_WAS: reading from GFS run 2026-11-21T12Z (logged 2026-11-21T20-22-05Z) is more than 6 hours behind the newest run (2026-11-22T12Z); not used",
-  "source": "wind_live"
- },
- "wind_live|2026_11_LV_DEN: reading from GFS run 2026-11-21T12Z (logged 2026-11-21T20-22-05Z) is more than 6 hours behind the newest run (2026-11-22T12Z); not used": {
-  "count": 1,
-  "first": "2026-11-22 20:08 UTC",
-  "last": "2026-11-22 20:08 UTC",
-  "message": "2026_11_LV_DEN: reading from GFS run 2026-11-21T12Z (logged 2026-11-21T20-22-05Z) is more than 6 hours behind the newest run (2026-11-22T12Z); not used",
-  "source": "wind_live"
- },
- "wind_live|2026_11_PIT_PHI: reading from GFS run 2026-11-21T12Z (logged 2026-11-21T20-22-05Z) is more than 6 hours behind the newest run (2026-11-22T12Z); not used": {
-  "count": 7,
-  "first": "2026-11-22 20:08 UTC",
-  "last": "2026-11-22 20:17 UTC",
-  "message": "2026_11_PIT_PHI: reading from GFS run 2026-11-21T12Z (logged 2026-11-21T20-22-05Z) is more than 6 hours behind the newest run (2026-11-22T12Z); not used",
-  "source": "wind_live"
  },
  "wind_live|2026_12_CAR_TB: reading from GFS run 2026-11-28T12Z (logged 2026-11-28T21-31-09Z) is more than 6 hours behind the newest run (2026-11-29T12Z); not used": {
   "count": 1,
@@ -272,11 +251,46 @@
   "message": "2026_12_TEN_JAX: wind reading from the Japan model alone (the other forecast is missing), not the two-model mean",
   "source": "wind_live"
  },
+ "wind_live|2026_13_BUF_NE: GFS MOS run 2026-12-06T06Z at KOWD gave no wind, rain chance, temperature": {
+  "count": 2,
+  "first": "2026-12-06 21:08 UTC",
+  "last": "2026-12-06 21:14 UTC",
+  "message": "2026_13_BUF_NE: GFS MOS run 2026-12-06T06Z at KOWD gave no wind, rain chance, temperature",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_BUF_NE: newest pull (2026-12-06T21-06-22Z) has no rain chance; using the 2026-12-05T21-43-59Z reading": {
+  "count": 7,
+  "first": "2026-12-06 21:12 UTC",
+  "last": "2026-12-06 21:26 UTC",
+  "message": "2026_13_BUF_NE: newest pull (2026-12-06T21-06-22Z) has no rain chance; using the 2026-12-05T21-43-59Z reading",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_BUF_NE: newest pull (2026-12-06T21-06-22Z) has no temperature; using the 2026-12-05T21-43-59Z reading": {
+  "count": 6,
+  "first": "2026-12-06 21:12 UTC",
+  "last": "2026-12-06 21:26 UTC",
+  "message": "2026_13_BUF_NE: newest pull (2026-12-06T21-06-22Z) has no temperature; using the 2026-12-05T21-43-59Z reading",
+  "source": "wind_live"
+ },
  "wind_live|2026_13_BUF_NE: reading from GFS run 2026-12-04T00Z (logged 2026-12-04T09-36-54Z) is more than 6 hours behind the newest run (2026-12-05T12Z); not used": {
   "count": 1,
   "first": "2026-12-05 21:43 UTC",
   "last": "2026-12-05 21:43 UTC",
   "message": "2026_13_BUF_NE: reading from GFS run 2026-12-04T00Z (logged 2026-12-04T09-36-54Z) is more than 6 hours behind the newest run (2026-12-05T12Z); not used",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_BUF_NE: reading from GFS run 2026-12-05T12Z (logged 2026-12-05T21-43-59Z) is more than 6 hours behind the newest run (2026-12-06T12Z); not used": {
+  "count": 5,
+  "first": "2026-12-06 21:06 UTC",
+  "last": "2026-12-06 21:24 UTC",
+  "message": "2026_13_BUF_NE: reading from GFS run 2026-12-05T12Z (logged 2026-12-05T21-43-59Z) is more than 6 hours behind the newest run (2026-12-06T12Z); not used",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_BUF_NE: wind reading from the Japan model alone (the other forecast is missing), not the two-model mean": {
+  "count": 2,
+  "first": "2026-12-06 21:08 UTC",
+  "last": "2026-12-06 21:14 UTC",
+  "message": "2026_13_BUF_NE: wind reading from the Japan model alone (the other forecast is missing), not the two-model mean",
   "source": "wind_live"
  },
  "wind_live|2026_13_CIN_CLE: reading from GFS run 2026-12-04T00Z (logged 2026-12-04T09-36-54Z) is more than 6 hours behind the newest run (2026-12-05T12Z); not used": {
@@ -293,11 +307,67 @@
   "message": "2026_13_CIN_CLE: wind reading from GFS MOS alone (the other forecast is missing), not the two-model mean",
   "source": "wind_live"
  },
+ "wind_live|2026_13_DAL_SEA: GFS MOS run 2026-12-06T06Z at KBFI gave no wind, rain chance, temperature": {
+  "count": 2,
+  "first": "2026-12-06 21:12 UTC",
+  "last": "2026-12-06 21:18 UTC",
+  "message": "2026_13_DAL_SEA: GFS MOS run 2026-12-06T06Z at KBFI gave no wind, rain chance, temperature",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_DAL_SEA: newest pull (2026-12-06T21-06-22Z) has no rain chance; using the 2026-12-05T21-43-59Z reading": {
+  "count": 7,
+  "first": "2026-12-06 21:12 UTC",
+  "last": "2026-12-06 21:26 UTC",
+  "message": "2026_13_DAL_SEA: newest pull (2026-12-06T21-06-22Z) has no rain chance; using the 2026-12-05T21-43-59Z reading",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_DAL_SEA: newest pull (2026-12-06T21-06-22Z) has no temperature; using the 2026-12-05T21-43-59Z reading": {
+  "count": 6,
+  "first": "2026-12-06 21:12 UTC",
+  "last": "2026-12-06 21:26 UTC",
+  "message": "2026_13_DAL_SEA: newest pull (2026-12-06T21-06-22Z) has no temperature; using the 2026-12-05T21-43-59Z reading",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_DAL_SEA: reading from GFS run 2026-12-05T12Z (logged 2026-12-05T21-43-59Z) is more than 6 hours behind the newest run (2026-12-06T12Z); not used": {
+  "count": 7,
+  "first": "2026-12-06 21:06 UTC",
+  "last": "2026-12-06 21:26 UTC",
+  "message": "2026_13_DAL_SEA: reading from GFS run 2026-12-05T12Z (logged 2026-12-05T21-43-59Z) is more than 6 hours behind the newest run (2026-12-06T12Z); not used",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_DAL_SEA: wind reading from the Japan model alone (the other forecast is missing), not the two-model mean": {
+  "count": 2,
+  "first": "2026-12-06 21:12 UTC",
+  "last": "2026-12-06 21:18 UTC",
+  "message": "2026_13_DAL_SEA: wind reading from the Japan model alone (the other forecast is missing), not the two-model mean",
+  "source": "wind_live"
+ },
  "wind_live|2026_13_HOU_PIT: GFS MOS run 2026-12-03T18Z at KPIT gave no wind, rain chance, temperature": {
   "count": 2,
   "first": "2026-12-04 09:37 UTC",
   "last": "2026-12-04 09:39 UTC",
   "message": "2026_13_HOU_PIT: GFS MOS run 2026-12-03T18Z at KPIT gave no wind, rain chance, temperature",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_HOU_PIT: GFS MOS run 2026-12-06T06Z at KPIT gave no wind, rain chance, temperature": {
+  "count": 2,
+  "first": "2026-12-06 21:10 UTC",
+  "last": "2026-12-06 21:16 UTC",
+  "message": "2026_13_HOU_PIT: GFS MOS run 2026-12-06T06Z at KPIT gave no wind, rain chance, temperature",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_HOU_PIT: newest pull (2026-12-06T21-06-22Z) has no rain chance; using the 2026-12-05T21-43-59Z reading": {
+  "count": 7,
+  "first": "2026-12-06 21:12 UTC",
+  "last": "2026-12-06 21:26 UTC",
+  "message": "2026_13_HOU_PIT: newest pull (2026-12-06T21-06-22Z) has no rain chance; using the 2026-12-05T21-43-59Z reading",
+  "source": "wind_live"
+ },
+ "wind_live|2026_13_HOU_PIT: newest pull (2026-12-06T21-06-22Z) has no temperature; using the 2026-12-05T21-43-59Z reading": {
+  "count": 6,
+  "first": "2026-12-06 21:12 UTC",
+  "last": "2026-12-06 21:26 UTC",
+  "message": "2026_13_HOU_PIT: newest pull (2026-12-06T21-06-22Z) has no temperature; using the 2026-12-05T21-43-59Z reading",
   "source": "wind_live"
  },
  "wind_live|2026_13_HOU_PIT: reading from GFS run 2026-12-03T18Z (logged 2026-12-04T09-36-54Z) is more than 6 hours behind the newest run (2026-12-05T12Z); not used": {
@@ -307,10 +377,17 @@
   "message": "2026_13_HOU_PIT: reading from GFS run 2026-12-03T18Z (logged 2026-12-04T09-36-54Z) is more than 6 hours behind the newest run (2026-12-05T12Z); not used",
   "source": "wind_live"
  },
+ "wind_live|2026_13_HOU_PIT: reading from GFS run 2026-12-05T12Z (logged 2026-12-05T21-43-59Z) is more than 6 hours behind the newest run (2026-12-06T12Z); not used": {
+  "count": 7,
+  "first": "2026-12-06 21:06 UTC",
+  "last": "2026-12-06 21:26 UTC",
+  "message": "2026_13_HOU_PIT: reading from GFS run 2026-12-05T12Z (logged 2026-12-05T21-43-59Z) is more than 6 hours behind the newest run (2026-12-06T12Z); not used",
+  "source": "wind_live"
+ },
  "wind_live|2026_13_HOU_PIT: wind reading from the Japan model alone (the other forecast is missing), not the two-model mean": {
-  "count": 2,
+  "count": 4,
   "first": "2026-12-04 09:37 UTC",
-  "last": "2026-12-04 09:39 UTC",
+  "last": "2026-12-06 21:16 UTC",
   "message": "2026_13_HOU_PIT: wind reading from the Japan model alone (the other forecast is missing), not the two-model mean",
   "source": "wind_live"
  },

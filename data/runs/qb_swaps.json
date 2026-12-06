@@ -10,6 +10,7 @@
   "BAL Olaivavega Ioane",
   "BAL Tyler Loop",
   "BUF Joshua Palmer",
+  "BUF Mike Danna",
   "HOU Jake Hummel",
   "IND Alec Pierce",
   "IND Caden Curry",
@@ -25,10 +26,21 @@
   "LV Jackson Powers-Johnson",
   "LV Tim Keenan III",
   "LV Tonka Hemingway",
+  "MIA JuJu Brents",
   "NYJ David Onyemata",
   "NYJ Omar Cooper Jr."
  ],
- "swaps": [],
+ "swaps": [
+  {
+   "game_id": "2026_13_DET_ATL",
+   "team": "ATL",
+   "from": "00-0039917",
+   "from_name": "Michael Penix Jr.",
+   "to": "00-0027973",
+   "to_name": "Andy Dalton",
+   "source": "depth chart"
+  }
+ ],
  "conflicts": [
   {
    "game_id": "2026_13_PHI_ARI",

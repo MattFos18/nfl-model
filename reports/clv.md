@@ -5,9 +5,9 @@ Each live bet's consensus line when the game first flagged for that side (the tr
 | Rule | Closed bets | Avg CLV (pts) | Beat the close | Same | Worse | Pending | Avg CLV (no-vig prob) |
 |---|---|---|---|---|---|---|---|
 | Spreads, 4+ edge | 13 | +0.23 | 38% | 7 | 1 | 0 | -0.1% (7) |
-| Unders, 55%+ chance | 34 | +0.10 | 21% | 19 | 8 | 5 | -0.3% (19) |
-| Wind unders, 10+ mph | 27 | +0.07 | 19% | 19 | 3 | 5 | -0.2% (19) |
-| All live bets | 74 | +0.11 | 23% | 45 | 12 | 10 | -0.2% (45) |
+| Unders, 55%+ chance | 38 | +0.22 | 29% | 19 | 8 | 1 | -0.3% (19) |
+| Wind unders, 10+ mph | 31 | +0.19 | 26% | 20 | 3 | 2 | -0.3% (20) |
+| All live bets | 82 | +0.21 | 29% | 46 | 12 | 3 | -0.2% (46) |
 
 ## Every bet
 
@@ -60,10 +60,10 @@ Each live bet's consensus line when the game first flagged for that side (the tr
 | shadowunder |     12 | 2026_12_NO_CIN  | Under 48.5 | 2026-11-24 20:29 UTC | first flag   |   50.5 |       nan   |    48.5 |       2   |            | 2026-11-28 21:31 UTC | closed   |
 | shadowunder |     12 | 2026_12_TEN_JAX | Under 48.5 | 2026-11-27 01:37 UTC | first flag   |   49.5 |       nan   |    48.5 |       1   |            | 2026-11-28 21:31 UTC | closed   |
 | shadowunder |     12 | 2026_12_SEA_SF  | Under 41.5 | 2026-11-28 21:29 UTC | first flag   |   41.5 |       nan   |    40.5 |       1   |            | 2026-11-29 21:11 UTC | closed   |
-| shadowunder |     13 | 2026_13_DET_ATL | Under 53.5 | 2026-12-04 09:34 UTC | first flag   |   54.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |
-| shadowunder |     13 | 2026_13_JAX_CHI | Under 43.5 | 2026-12-04 09:34 UTC | first flag   |   44.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |
-| shadowunder |     13 | 2026_13_CIN_CLE | Under 40.5 | 2026-12-04 09:34 UTC | first flag   |   42.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |
-| shadowunder |     13 | 2026_13_WAS_TEN | Under 42.5 | 2026-12-04 09:34 UTC | first flag   |   43.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |
+| shadowunder |     13 | 2026_13_DET_ATL | Under 53.5 | 2026-12-04 09:34 UTC | first flag   |   54.5 |       nan   |    53.5 |       1   |            | 2026-12-05 21:44 UTC | closed   |
+| shadowunder |     13 | 2026_13_JAX_CHI | Under 43.5 | 2026-12-04 09:34 UTC | first flag   |   44.5 |       nan   |    43.5 |       1   |            | 2026-12-05 21:44 UTC | closed   |
+| shadowunder |     13 | 2026_13_CIN_CLE | Under 40.5 | 2026-12-04 09:34 UTC | first flag   |   42.5 |       nan   |    40.5 |       2   |            | 2026-12-05 21:44 UTC | closed   |
+| shadowunder |     13 | 2026_13_WAS_TEN | Under 42.5 | 2026-12-04 09:34 UTC | first flag   |   43.5 |       nan   |    42.5 |       1   |            | 2026-12-05 21:44 UTC | closed   |
 | shadowunder |     13 | 2026_13_DAL_SEA | Under 51.5 | 2026-12-04 09:34 UTC | first flag   |   51.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |
 | windunder   |      4 | 2026_04_PIT_CLE | Under 38.5 | 2026-10-01 23:22 UTC | tracker row  |   38.5 |       nan   |    38.5 |       0   | +0.0%      | 2026-10-02 00:12 UTC | closed   |
 | windunder   |      4 | 2026_04_NE_BUF  | Under 49.5 | 2026-10-03 23:00 UTC | first flag   |   49.5 |       nan   |    49.5 |       0   | +0.9%      | 2026-10-04 16:56 UTC | closed   |
@@ -92,8 +92,9 @@ Each live bet's consensus line when the game first flagged for that side (the tr
 | windunder   |     12 | 2026_12_NYJ_MIA | Under 39.5 | 2026-11-28 21:29 UTC | first flag   |   39.5 |       nan   |    39.5 |       0   | +0.0%      | 2026-11-28 21:31 UTC | closed   |
 | windunder   |     12 | 2026_12_SEA_SF  | Under 41.5 | 2026-11-28 21:29 UTC | first flag   |   41.5 |       nan   |    40.5 |       1   |            | 2026-11-29 21:11 UTC | closed   |
 | windunder   |     12 | 2026_12_LV_CLE  | Under 37.5 | 2026-11-28 21:29 UTC | first flag   |   38.5 |       nan   |    37.5 |       1   |            | 2026-11-29 21:11 UTC | closed   |
-| windunder   |     13 | 2026_13_JAX_CHI | Under 43.5 | 2026-12-04 09:34 UTC | first flag   |   44.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |
-| windunder   |     13 | 2026_13_CIN_CLE | Under 40.5 | 2026-12-04 09:34 UTC | first flag   |   42.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |
-| windunder   |     13 | 2026_13_SF_NYG  | Under 46.5 | 2026-12-04 09:34 UTC | first flag   |   46.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |
-| windunder   |     13 | 2026_13_WAS_TEN | Under 42.5 | 2026-12-04 09:34 UTC | first flag   |   43.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |
+| windunder   |     13 | 2026_13_JAX_CHI | Under 43.5 | 2026-12-04 09:34 UTC | first flag   |   44.5 |       nan   |    43.5 |       1   |            | 2026-12-05 21:44 UTC | closed   |
+| windunder   |     13 | 2026_13_CIN_CLE | Under 40.5 | 2026-12-04 09:34 UTC | first flag   |   42.5 |       nan   |    40.5 |       2   |            | 2026-12-05 21:44 UTC | closed   |
+| windunder   |     13 | 2026_13_SF_NYG  | Under 46.5 | 2026-12-04 09:34 UTC | first flag   |   46.5 |       nan   |    46.5 |       0   | -1.7%      | 2026-12-05 21:44 UTC | closed   |
+| windunder   |     13 | 2026_13_WAS_TEN | Under 42.5 | 2026-12-04 09:34 UTC | first flag   |   43.5 |       nan   |    42.5 |       1   |            | 2026-12-05 21:44 UTC | closed   |
 | windunder   |     13 | 2026_13_HOU_PIT | Under 36.5 | 2026-12-04 09:34 UTC | first flag   |   37.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |
+| windunder   |     13 | 2026_13_DAL_SEA | Under 51.5 | 2026-12-06 21:03 UTC | first flag   |   51.5 |       nan   |   nan   |     nan   |            | nan                  | pending  |

@@ -1,4 +1,4 @@
-# Calibration audit, 2026-12-05 22:02 UTC
+# Calibration audit, 2026-12-06 21:32 UTC
 
 Every chance the model states against what happened, regular season, from the committed prediction table (pred_v3) and results (games). Said is the mean stated chance in the bucket, z is how many binomial standard errors the outcome sits from it. A bucket with 150+ games and |z| over 2.5 fails the health check (the three checked tables are the calibrated home win chance, the calibrated cover chance and the calibrated over chance, the figures the cards show); every other table is the audit's record and does not fail. Windows are the backtest's: 2015-18 untouched, 2019-22 tuning, 2023-25 held out. Rebuilt by nflmodel.tie_check on every run.
 
@@ -190,8 +190,8 @@ Calibrated cover chance = picks.calibration's logistic on |edge| capped at 7, fi
 | 2015-18 | underdog | 620 | 0.519 | 0.510 | -0.5 | 89 | 0.584 |
 | 2015-18 | favorite | 370 | 0.513 | 0.497 | -0.6 | 32 | 0.469 |
 | 2015-18 | high total | 294 | 0.517 | 0.510 | -0.2 | 36 | 0.472 |
-| 2015-18 | mid total | 326 | 0.516 | 0.509 | -0.2 | 38 | 0.500 |
-| 2015-18 | low total | 374 | 0.518 | 0.497 | -0.8 | 47 | 0.660 |
+| 2015-18 | mid total | 372 | 0.516 | 0.511 | -0.2 | 43 | 0.488 |
+| 2015-18 | low total | 328 | 0.519 | 0.494 | -0.9 | 42 | 0.690 |
 | 2015-18 | primetime | 200 | 0.519 | 0.495 | -0.7 | 26 | 0.615 |
 | 2015-18 | daytime | 794 | 0.517 | 0.508 | -0.5 | 95 | 0.537 |
 | 2015-18 | non-divisional | 620 | 0.517 | 0.505 | -0.6 | 68 | 0.559 |
@@ -200,9 +200,9 @@ Calibrated cover chance = picks.calibration's logistic on |edge| capped at 7, fi
 | 2019-22 | away side | 454 | 0.517 | 0.562 | +1.9 | 59 | 0.644 |
 | 2019-22 | favorite | 354 | 0.512 | 0.480 | -1.2 | 18 | 0.444 |
 | 2019-22 | underdog | 677 | 0.522 | 0.557 | +1.8 | 119 | 0.622 |
-| 2019-22 | mid total | 330 | 0.520 | 0.515 | -0.2 | 43 | 0.651 |
+| 2019-22 | mid total | 364 | 0.519 | 0.505 | -0.5 | 45 | 0.644 |
 | 2019-22 | high total | 377 | 0.515 | 0.533 | +0.7 | 37 | 0.595 |
-| 2019-22 | low total | 324 | 0.521 | 0.543 | +0.8 | 57 | 0.561 |
+| 2019-22 | low total | 290 | 0.522 | 0.559 | +1.3 | 55 | 0.564 |
 | 2019-22 | primetime | 208 | 0.518 | 0.505 | -0.4 | 23 | 0.522 |
 | 2019-22 | daytime | 823 | 0.519 | 0.537 | +1.0 | 114 | 0.614 |
 | 2019-22 | divisional | 376 | 0.520 | 0.545 | +1.0 | 53 | 0.547 |
@@ -212,8 +212,8 @@ Calibrated cover chance = picks.calibration's logistic on |edge| capped at 7, fi
 | 2023-25 | favorite | 311 | 0.514 | 0.521 | +0.3 | 15 | 0.667 |
 | 2023-25 | underdog | 486 | 0.518 | 0.488 | -1.3 | 49 | 0.653 |
 | 2023-25 | high total | 201 | 0.516 | 0.398 | -3.3 | 18 | 0.556 |
-| 2023-25 | low total | 379 | 0.517 | 0.538 | +0.8 | 38 | 0.658 |
-| 2023-25 | mid total | 217 | 0.514 | 0.530 | +0.5 | 8 | 0.875 |
+| 2023-25 | low total | 316 | 0.518 | 0.535 | +0.6 | 35 | 0.714 |
+| 2023-25 | mid total | 280 | 0.514 | 0.536 | +0.7 | 11 | 0.636 |
 | 2023-25 | primetime | 170 | 0.515 | 0.453 | -1.6 | 14 | 0.643 |
 | 2023-25 | daytime | 627 | 0.516 | 0.514 | -0.1 | 50 | 0.660 |
 | 2023-25 | non-divisional | 514 | 0.516 | 0.502 | -0.6 | 39 | 0.641 |
