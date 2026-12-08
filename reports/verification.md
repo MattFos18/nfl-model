@@ -33,11 +33,11 @@ PFR counts a few things differently from nflverse (sacks in plays, penalty first
 
 ## 2. Points in the team table equal the schedule scores
 
-8018 team-game rows, 0 mismatches.
+8044 team-game rows, 0 mismatches.
 
 ## 3. What one offense gained equals what the other defense allowed
 
-8018 pairs, 0 mismatches.
+8044 pairs, 0 mismatches.
 
 ## 4. Known results
 

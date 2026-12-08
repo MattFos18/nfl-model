@@ -12,3 +12,4 @@ run_at,season,week,game_id,bet,odds,stake,stake_pct,book,spread_edge,total_edge,
 2026-11-24 20:29 UTC,2026,12,2026_12_CHI_DET,DET +2.5,-106,1.0,2.7,DraftKings,5.97,-4.51,0.65
 2026-11-27 01:37 UTC,2026,12,2026_12_DEN_PIT,PIT +4.5,-102,1.0,2.35,Draft Kings,4.71,-0.82,0.663
 2026-11-28 21:29 UTC,2026,12,2026_12_NYG_IND,IND +5.5,-112,1.0,0.94,DraftKings,4.27,2.97,0.648
+2026-12-08 21:43 UTC,2026,14,2026_14_CHI_MIA,MIA +16.5,-103,1.0,2.62,DraftKings,5.32,-1.08,0.638
